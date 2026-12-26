@@ -6,7 +6,7 @@ I tested this on 203 catchments in peninsular India. Each was treated as if it h
 
 ## What I found
 
-**1. Measure in the monsoon, and believe it only in part.** With thirty days of measurements in August, the typical river's score rises by 0.05 (95% range 0.01 to 0.10). With thirty days in February it does not change (0.00, -0.01 to 0.01). August scored highest, but not clearly higher than July, September or October. Taken at face value, the measurements did not help in any month: one month in one year is a poor guide to the next ten.
+**1. Measure in the monsoon, and believe it only in part.** With thirty days of measurements in August, the typical river's score rises by 0.05 (95% range 0.01 to 0.10). With thirty days in February it does not change (0.00, -0.01 to 0.01). August scored highest, but September and October were not clearly worse. Taken at face value, the measurements did not help in any month: one month in one year is a poor guide to the next ten.
 
 ![Change in score by month](figures/months.png)
 
