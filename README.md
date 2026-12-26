@@ -6,15 +6,15 @@ I tested this on 203 catchments in peninsular India. Each was treated as if it h
 
 ## What I found
 
-**1. Pick August, and believe it only in part.** Thirty days of measurements in August raise the median score by 0.05 (95% range 0.01 to 0.10). Thirty days in February add nothing. Taking the measurements at face value does not help in any month, because they mostly reflect that year's weather.
+**1. Measure in the monsoon, and believe it only in part.** With thirty days of measurements in August, the typical river's score rises by 0.05 (95% range 0.01 to 0.10). With thirty days in February it does not change (0.00, -0.01 to 0.01). August scored highest, but not clearly higher than July, September or October. Taken at face value, the measurements did not help in any month: one month in one year is a poor guide to the next ten.
 
 ![Change in score by month](figures/months.png)
 
-**2. Five visits get most of what a month gets.** Five single days spread over the monsoon add 0.03 (0.02 to 0.05). A full year adds 0.07 (0.04 to 0.12).
+**2. A few monsoon days already help.** Five days add 0.03 to 0.04, whether they are spread from June to September or taken in a row in August. A full year adds 0.07 (0.04 to 0.12).
 
 ![Change in score by plan](figures/plans.png)
 
-**3. With no gauge at all, a deep network was not better than simpler models.** An LSTM scored 0.37, gradient-boosted trees 0.40, and a four-parameter water balance model from 2003 0.37. Averaging the three gave 0.42, better than the LSTM alone. With 23 years of its own records, a river reaches about 0.52.
+**3. With no gauge at all, a deep network was not better than simpler models.** An LSTM scored 0.37, gradient-boosted trees 0.40, and GR4J, a water balance model with four parameters, 0.37. Averaging the three gave 0.42, better than the LSTM alone. With 23 years of its own records, a river reaches about 0.52.
 
 ![Scores with and without a gauge](figures/ungauged.png)
 
@@ -23,9 +23,11 @@ The score is the Kling-Gupta efficiency (KGE): 1 is perfect, and always guessing
 ## What to be careful about
 
 - **The planned method failed.** I first wrote down a Bayesian correction, and it gave no gain: -0.01 (-0.14 to 0.09). The rule above replaced it after I had seen that. It was learned only on other rivers and earlier years, but it is not a clean test of a plan made in advance. The [design document](docs/design.md) lists every change.
-- **It does not help every river.** With August measurements, 62% of rivers got better and 38% got worse. Nearly all the gain is in rivers the models predict badly (0.19, against 0.01 for the rest), and without a gauge you cannot tell which those are.
+- **The method matters.** I tried two forms of the rule from two starting points, and fine-tuning the LSTM. In August they gained between 0.03 and 0.09. Fine-tuning also gained a little in February, 0.02 (0.01 to 0.03), starting from the weaker LSTM. All are in `results/main_result.csv`.
+- **It does not help every river.** With August measurements, 62% of rivers got better and 38% got worse. Nearly all the gain is in rivers the models predict badly (0.19, against 0.01 for the rest), and it is hard to tell in advance which those are.
+- **There are only 15 river systems,** and they are very unequal in size. The ranges account for that, but not for the luck of training the models once more.
 - **It is about overall flow, not floods.** Peaks were not tested separately.
-- **The records are imperfect.** I removed 15 catchments where more water leaves than falls as rain, and days where the flow is impossible for the rain. Many rivers are dammed, and dam releases are not in the data.
+- **The records are imperfect.** Of 242 catchments I removed 15 where more water leaves than falls as rain, 7 whose published areas disagree, and 17 with too little test data. Many rivers are dammed, and dam releases are not in the data.
 - **The rainfall is measured rainfall.** A real forecast would have to use predicted rain and would do worse.
 
 ## How it works

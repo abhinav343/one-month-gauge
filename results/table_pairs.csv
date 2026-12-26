@@ -1,0 +1,9 @@
+comparison,difference,low,high,catchments
+"August minus February, 30 days",0.0424,0.0059,0.0886,197
+"August minus June, 30 days",0.0305,-0.0010,0.0587,197
+"August minus July, 30 days",0.0242,0.0056,0.0400,202
+"August minus September, 30 days",0.0181,-0.0011,0.0484,202
+"August minus October, 30 days",0.0226,-0.0040,0.0489,202
+30 days in August minus 5 single days,0.0104,-0.0191,0.0405,199
+5 days in a row in August minus 5 single days,0.0002,-0.0301,0.0125,199
+a full year minus 30 days in August,0.0313,0.0037,0.0553,194

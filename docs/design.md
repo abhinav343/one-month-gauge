@@ -63,8 +63,14 @@ Recorded 27 December 2026.
 
 1. **The planned correction failed.** The Bayesian correction gave no gain from 30 days in August (-0.01, 95% range -0.14 to 0.09) and made predictions worse after 5 days in August. It assumes errors of the same size all year and no difference between one year and the next. Both are false in the monsoon. It is still reported, in `results/main_result.csv`.
 2. **It was checked that this was not a mistake in the code.** The ratio of measured to predicted flow in a single year is correlated with the same ratio in the test years (0.5 to 0.8), and correcting with the whole test period raises the median score from 0.37 to 0.57. So the information is there, but one year carries a lot of that year's own weather.
-3. **A simpler rule was added:** believe the campaign only in part. How far is one number for each kind of campaign, chosen on donor rivers in 1988 to 2003 with predictions from models that never saw them (`src/one_month_gauge/trust.py`). The target rivers were scored once with it.
-4. **The average of the LSTM, LightGBM and regional GR4J was added** as a starting point, because averaging models could by itself explain a gain. It scored better than any one of them, so the main results now start from it. The rule was learned again for this starting point.
+3. **A simpler rule was added:** believe the campaign only in part. How far is one number for each kind of campaign, chosen on donor rivers in 1988 to 2003 with predictions from models that never saw them (`src/one_month_gauge/trust.py`). The target rivers played no part in choosing it.
+4. **The average of the LSTM, LightGBM and regional GR4J was added** as a starting point, because averaging models could by itself explain a gain. It scored better than any one of them, so the main results now start from it. The rule was learned again for this starting point. In all, two forms of the rule were scored from two starting points, and all four are in `results/table_campaigns.csv`. The README leads with the blend from the average, which also did best on donor rivers.
 5. **Campaign years are combined with the median, not the mean.** KGE has a long negative tail, and one bad year could dominate a river's mean. With the mean, the planned test gives -0.06 (-0.21 to 0.04), which leads to the same conclusion.
 
 Because of points 3 to 5, the August result is not a clean test of a plan made in advance. The rule itself never used the target rivers.
+
+An independent review of the code then found three small departures from the plan. None changes a number in the README.
+
+- The fine-tuning settings and the number of epochs were chosen on donors pooled over all folds, so a target river's record before 2004 had a small say in them.
+- Catchments are excluded using their whole flow record, including the test years. Using only earlier years would change two borderline cases.
+- The review also led to more careful wording about which month is best.

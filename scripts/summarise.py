@@ -60,6 +60,21 @@ def main():
     out.to_csv(C.RES / "main_result.csv", index=False, float_format="%.4f")
     print(out.round(3).to_string())
 
+    # plans against each other, river by river
+    q = g[(g.base == "Average") & (g.method == "Trusted GR4J blend")].set_index(["plan", "days", "month", "catchment"]).gain
+    aug = q.loc["run", 30, 8]
+    pairs = [(f"August minus {n}, 30 days", aug, q.loc["run", 30, m]) for n, m in
+             (("February", 2), ("June", 6), ("July", 7), ("September", 9), ("October", 10))]
+    pairs += [("30 days in August minus 5 single days", aug, q.loc["visits", 5, 6]), ("5 days in a row in August minus 5 single days", q.loc["run", 5, 8], q.loc["visits", 5, 6]),
+              ("a full year minus 30 days in August", q.loc["run", 365, 6], aug)]
+    w = []
+    for n, a, b in pairs:
+        v = (a - b).dropna()
+        w.append((n, *score.boot_median(v, v.index // 1000), len(v)))
+    w = pd.DataFrame(w, columns=["comparison", "difference", "low", "high", "catchments"])
+    w.to_csv(C.RES / "table_pairs.csv", index=False, float_format="%.4f")
+    print(w.round(3).to_string())
+
     # who gains: by starting skill and by reservoirs
     storage = pd.read_csv(C.DATA / "attributes_csv/camels_ind_anth.csv").set_index("gauge_id").total_storage.fillna(0)
     area = pd.read_csv(C.DATA / "attributes_csv/camels_ind_topo.csv").set_index("gauge_id").ghi_area

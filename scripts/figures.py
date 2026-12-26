@@ -31,7 +31,7 @@ def months():
     ax.set_xlabel("Month with the temporary gauge (30 days)")
     ax.set_ylabel("Change in score (KGE)")
     ax.legend(loc="lower center", bbox_to_anchor=(0.5, -0.32), ncol=2)
-    ax.set_title("August helps, February does not, and full belief never helps")
+    ax.set_title("Monsoon months help, if the measurements are believed only in part")
     fig.savefig(C.FIG / "months.png")
 
 
@@ -52,7 +52,7 @@ def plans():
     ax.set_xlim(-0.03, 0.145)
     ax.grid(axis="y", visible=False)
     ax.set_xlabel("Change in score (KGE), median river with 95% range")
-    ax.set_title("Five well-spread visits get most of what a month gets")
+    ax.set_title("A few monsoon days already help")
     fig.savefig(C.FIG / "plans.png")
 
 
