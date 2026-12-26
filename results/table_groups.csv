@@ -1,0 +1,5 @@
+group,gain,low,high,kge_without,catchments
+"poor start, below 0.3",0.1929,0.1090,0.3990,-0.1841,71
+0.3 or better,0.0088,-0.0160,0.0525,0.5624,131
+less reservoir storage than the median,0.0438,0.0183,0.1108,0.4022,101
+more reservoir storage,0.0518,-0.0129,0.1110,0.4389,101

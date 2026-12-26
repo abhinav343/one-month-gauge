@@ -1,0 +1,19 @@
+base,method,comparison,gain,low,high,catchments
+LSTM,Bayesian correction,30 days in August against none,-0.0142,-0.1367,0.0864,202
+LSTM,Bayesian correction,30 days in February against none,0.0066,-0.0199,0.0285,198
+LSTM,Bayesian correction,August minus February,-0.0165,-0.1561,0.0403,197
+LSTM,Trusted ratio,30 days in August against none,0.0689,0.0109,0.0978,202
+LSTM,Trusted ratio,30 days in February against none,0.0000,0.0000,0.0000,198
+LSTM,Trusted ratio,August minus February,0.0522,0.0092,0.0793,197
+LSTM,Trusted GR4J blend,30 days in August against none,0.0892,0.0247,0.1367,202
+LSTM,Trusted GR4J blend,30 days in February against none,0.0086,-0.0353,0.0752,198
+LSTM,Trusted GR4J blend,August minus February,0.0529,-0.0010,0.0793,197
+LSTM,Fine-tuned LSTM,30 days in August against none,0.0396,0.0282,0.0550,202
+LSTM,Fine-tuned LSTM,30 days in February against none,0.0173,0.0094,0.0250,198
+LSTM,Fine-tuned LSTM,August minus February,0.0250,0.0116,0.0318,197
+Average,Trusted ratio,30 days in August against none,0.0297,0.0076,0.1031,202
+Average,Trusted ratio,30 days in February against none,0.0000,0.0000,0.0000,198
+Average,Trusted ratio,August minus February,0.0245,0.0036,0.1056,197
+Average,Trusted GR4J blend,30 days in August against none,0.0500,0.0058,0.0966,202
+Average,Trusted GR4J blend,30 days in February against none,0.0029,-0.0108,0.0128,198
+Average,Trusted GR4J blend,August minus February,0.0424,0.0059,0.0886,197
