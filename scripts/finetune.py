@@ -23,6 +23,7 @@ def load_model(name, n_in):
     d = torch.load(C.ART / f"{name}.pt", weights_only=False)
     net = lstm.RunoffLSTM(n_in)
     net.load_state_dict(d["state"])
+    net.eval()  # without this, dropout blurs every prediction
     return net, d["sc"]
 
 

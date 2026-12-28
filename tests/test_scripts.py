@@ -25,3 +25,17 @@ def test_lightgbm_fits():
     F = lgbm_features(x, static)
     g = fit_lightgbm(r, F, np.ones(3000, bool), np.arange(3))
     assert np.corrcoef(g.predict(F[3]), r.q[3])[0, 1] > 0.8
+
+
+def test_loaded_models_predict_without_dropout(tmp_path, monkeypatch):
+    import torch
+
+    import finetune
+    from one_month_gauge import config as C
+    from one_month_gauge import lstm
+
+    monkeypatch.setattr(C, "ART", tmp_path)
+    torch.save({"state": lstm.RunoffLSTM(3).state_dict(), "sc": None}, tmp_path / "m.pt")
+    net, _ = finetune.load_model("m", 3)
+    z, days = np.random.default_rng(0).normal(size=(400, 3)).astype(np.float32), np.arange(400) >= 300
+    assert np.array_equal(finetune.run(net, z, days), finetune.run(net, z, days), equal_nan=True)
