@@ -84,17 +84,17 @@ def floods():
     names = ["LSTM", "GR4J, regional", "LightGBM", "Average", "Average + 30 days in August", "LSTM with own 23-year record"]
     fig, ax = plt.subplots(figsize=(8.4, 3.7))
     for i, n in enumerate(names):
-        d, c = t.loc[n, "peak_bias"] * 100, (AQUA if "record" in n else BLUE)
+        d, c = t.loc[n, "maximum_bias"] * 100, (AQUA if "record" in n else BLUE)
         ax.plot([d.low, d.high], [i, i], color=c, lw=2)
         ax.plot(d["median"], i, "o", color=c, ms=8)
-        ax.text(3, i, f"{d['median']:.0f}%".replace("-", "\u2212"), va="center")
+        ax.text(5, i, f"{d['median']:.0f}%".replace("-", "\u2212"), va="center")
     ax.axvline(0, color=INK, lw=1)
     ax.set_yticks(range(len(names)), names, color=INK)
     ax.invert_yaxis()
-    ax.set_xlim(-60, 12)
+    ax.set_xlim(-50, 14)
     ax.grid(axis="y", visible=False)
-    ax.set_xlabel("Predicted size of the yearly peak against the measured one (%), median river with 95% range")
-    ax.set_title("Every model makes floods too small, even with 23 years of records")
+    ax.set_xlabel("Highest predicted day of the year against the highest measured one (%), median river with 95% range")
+    ax.set_title("Predicted floods are too small, even with 23 years of records")
     fig.savefig(C.FIG / "floods.png")
 
 

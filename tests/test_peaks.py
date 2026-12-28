@@ -21,6 +21,7 @@ def test_yearly_peaks_allow_two_days_but_not_three():
     r = peaks.yearly_peaks(o, s, years)
     assert r[0] == pytest.approx([-0.5, 1])
     assert r[1, 0] < -0.9
+    assert peaks.yearly_maximum_bias(o, s, years) == pytest.approx([-0.5, 0])  # timing does not matter here
 
 
 def test_responsive_visits_wait_for_high_water_and_never_look_ahead():

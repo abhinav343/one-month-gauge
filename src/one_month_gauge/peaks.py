@@ -34,6 +34,16 @@ def yearly_peaks(obs, sim, years, reach=2, min_days=300):
     return np.array(out, float).reshape(-1, 2)
 
 
+def yearly_maximum_bias(obs, sim, years, min_days=300):
+    """Highest predicted day over highest measured day of the same year, minus 1. Size only: timing does not matter."""
+    out = []
+    for y in np.unique(years):
+        d = np.flatnonzero((years == y) & np.isfinite(obs))
+        if len(d) >= min_days and obs[d].max() > 0:
+            out.append(sim[d].max() / obs[d].max() - 1)
+    return np.array(out)
+
+
 def responsive_visits(pred, first, last, limit, n=5, wait=10, close=5):
     """Day numbers of n visits between first and last, deciding each day from that day's prediction only.
 

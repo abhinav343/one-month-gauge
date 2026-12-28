@@ -18,11 +18,11 @@ I tested this on 203 catchments in peninsular India. Each was treated as if it h
 
 ![Scores with and without a gauge](figures/ungauged.png)
 
-**4. Every model makes floods too small.** The highest day of the year is underestimated by 37% (95% range 29% to 44%), even though the timing is right about 7 times in 10. Even a model trained on 23 years of the river's own records underestimates it by 36%. The month in August helps a little: the error in the total of the highest 2% of days falls from 31% to 27% (the typical river improves by 4 points, 2 to 8).
+**4. Predicted floods are too small.** The highest day of the year comes out 25% too low (95% range 13% to 32%), and even a model trained on 23 years of the river's own records is 24% too low. LightGBM comes closest, at 12% (25% too low to 2% too high). On the day itself it is worse: within two days of the real peak, the prediction is 37% too low, though the timing is right about 7 times in 10. The month in August helps a little. The error in the total of the highest 2% of days falls from 31% to 27%.
 
 ![Size of the yearly peak](figures/floods.png)
 
-**5. Watching the weather to pick the days did not help.** I expected five visits made when the model says the river is high to beat five fixed dates. They came out the same: 0.00 (-0.01 to 0.01). So fixed dates, which are easier to plan, are fine.
+**5. Going out when the river should be high did not help.** I expected five visits on days when the model says the flow is high to beat five fixed dates. They came out the same: 0.00 (-0.01 to 0.01). I tried only one rule for when to go, so a better one may exist. Until then, fixed dates are easier to plan.
 
 The score in points 1, 2, 3 and 5 is the Kling-Gupta efficiency (KGE): 1 is perfect, and always guessing the river's true mean gives -0.41.
 

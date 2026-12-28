@@ -42,3 +42,8 @@ Added 28 December 2026. The method did not change.
 - **Flood peaks.** As expected, every model underestimates them. August helped slightly more than expected: high-flow volume error changed by -0.043 (-0.084 to -0.016). The size error of single peaks also fell, by 0.038 (0.012 to 0.057). The share of peaks caught did not change.
 - **Visit days.** The expectation was wrong. Responsive minus fixed is 0.002 (-0.007 to 0.014) for the blend and -0.004 (-0.012 to 0.004) for the ratio. The trust learned for each is in `results/visit_trust.csv`.
 - **Units.** The README gives the changes in percentage points. The median river's change (4 points) is not exactly the difference between the two medians (31% and 27%).
+
+## Added after an independent review
+
+- **Size without timing.** The planned peak size error looks within 2 days of the measured peak, so a flood of the right size on the wrong day counts as too small. The highest predicted day of each year against the highest measured one, whatever the date, was added: 25% too low for the average of three models, not 37%. The README now leads with that number.
+- **The trigger is slightly generous.** It uses the whole of the same day's measured rain, which a person would not have that morning. It still did not help.

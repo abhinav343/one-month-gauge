@@ -75,8 +75,8 @@ def main():
         o = r.q[b, te]
 
         def add(name, year, sim):
-            pk = peaks.yearly_peaks(o, sim, water_year)
-            flood.append((r.ids[b], r.system[b], name, year, peaks.high_flow_bias(o, sim),
+            pk, mx = peaks.yearly_peaks(o, sim, water_year), peaks.yearly_maximum_bias(o, sim, water_year)
+            flood.append((r.ids[b], r.system[b], name, year, peaks.high_flow_bias(o, sim), np.median(mx) if len(mx) else np.nan,
                           np.median(pk[:, 0]) if len(pk) else np.nan, np.median(np.abs(pk[:, 0])) if len(pk) else np.nan,
                           pk[:, 1].mean() if len(pk) else np.nan, len(pk)))
 
@@ -92,7 +92,7 @@ def main():
         if b % 40 == 0:
             print(b, flush=True)
 
-    fl = pd.DataFrame(flood, columns=["catchment", "system", "model", "year", "high_flow_bias", "peak_bias", "peak_error", "caught", "peaks"])
+    fl = pd.DataFrame(flood, columns=["catchment", "system", "model", "year", "high_flow_bias", "maximum_bias", "peak_bias", "peak_error", "caught", "peaks"])
     fl.to_csv(C.RES / "flood_scores.csv", index=False, float_format="%.4f")
 
     rows, chosen = [], []
@@ -111,13 +111,13 @@ def main():
 
 def tables(fl, v):
     fl = fl.assign(high_flow_error=fl.high_flow_bias.abs())
-    cols = ["high_flow_bias", "high_flow_error", "peak_bias", "peak_error", "caught"]
+    cols = ["high_flow_bias", "high_flow_error", "maximum_bias", "peak_bias", "peak_error", "caught"]
     per = fl.groupby(["model", "catchment", "system"])[cols].median().reset_index()
     rows = [(m, c, *score.boot_median(d[c], d.system), d[c].notna().sum()) for m, d in per.groupby("model") for c in cols]
     base = per[per.model == "Average"].set_index("catchment")
     for m in ("Average + 30 days in August", "Average + a full year", "LSTM"):
         d = per[per.model == m]
-        for c in cols[1::2] + ["caught"]:
+        for c in ("high_flow_error", "peak_error", "caught"):
             x = d[c].to_numpy() - base[c].reindex(d.catchment).to_numpy()
             rows.append((f"{m}, minus Average", c, *score.boot_median(x, d.system), np.isfinite(x).sum()))
     t = pd.DataFrame(rows, columns=["model", "score", "median", "low", "high", "catchments"])
