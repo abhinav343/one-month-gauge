@@ -34,3 +34,11 @@ The decision uses only that day's prediction, made from weather up to that day. 
 ## Not done
 
 **Forecast rain.** Archived rain forecasts for these catchments and years (2007 to 2018) are not in CAMELS-IND, and building them from global reforecast archives is a project of its own. It stays a next step.
+
+## What came out
+
+Added 28 December 2026. The method did not change.
+
+- **Flood peaks.** As expected, every model underestimates them. August helped slightly more than expected: high-flow volume error changed by -0.043 (-0.084 to -0.016). The size error of single peaks also fell, by 0.038 (0.012 to 0.057). The share of peaks caught did not change.
+- **Visit days.** The expectation was wrong. Responsive minus fixed is 0.002 (-0.007 to 0.014) for the blend and -0.004 (-0.012 to 0.004) for the ratio. The trust learned for each is in `results/visit_trust.csv`.
+- **Units.** The README gives the changes in percentage points. The median river's change (4 points) is not exactly the difference between the two medians (31% and 27%).

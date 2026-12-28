@@ -79,7 +79,26 @@ def ungauged():
     fig.savefig(C.FIG / "ungauged.png")
 
 
+def floods():
+    t = pd.read_csv(C.RES / "table_floods.csv").set_index(["model", "score"])
+    names = ["LSTM", "GR4J, regional", "LightGBM", "Average", "Average + 30 days in August", "LSTM with own 23-year record"]
+    fig, ax = plt.subplots(figsize=(8.4, 3.7))
+    for i, n in enumerate(names):
+        d, c = t.loc[n, "peak_bias"] * 100, (AQUA if "record" in n else BLUE)
+        ax.plot([d.low, d.high], [i, i], color=c, lw=2)
+        ax.plot(d["median"], i, "o", color=c, ms=8)
+        ax.text(3, i, f"{d['median']:.0f}%".replace("-", "\u2212"), va="center")
+    ax.axvline(0, color=INK, lw=1)
+    ax.set_yticks(range(len(names)), names, color=INK)
+    ax.invert_yaxis()
+    ax.set_xlim(-60, 12)
+    ax.grid(axis="y", visible=False)
+    ax.set_xlabel("Predicted size of the yearly peak against the measured one (%), median river with 95% range")
+    ax.set_title("Every model makes floods too small, even with 23 years of records")
+    fig.savefig(C.FIG / "floods.png")
+
+
 if __name__ == "__main__":
     C.FIG.mkdir(exist_ok=True)
     style.use()
-    months(), plans(), ungauged()
+    months(), plans(), ungauged(), floods()

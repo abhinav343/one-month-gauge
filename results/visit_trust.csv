@@ -1,0 +1,21 @@
+visits,method,fold,trust,donor_gain
+fixed,Trusted GR4J blend,0,0.2000,0.0274
+fixed,Trusted GR4J blend,1,0.3000,0.0321
+fixed,Trusted GR4J blend,2,0.3000,0.0319
+fixed,Trusted GR4J blend,3,0.3000,0.0388
+fixed,Trusted GR4J blend,4,0.3000,0.0363
+fixed,Trusted ratio,0,0.3000,0.0455
+fixed,Trusted ratio,1,0.4000,0.0339
+fixed,Trusted ratio,2,0.3000,0.0396
+fixed,Trusted ratio,3,0.2000,0.0353
+fixed,Trusted ratio,4,0.4000,0.0381
+responsive,Trusted GR4J blend,0,0.4000,0.0445
+responsive,Trusted GR4J blend,1,0.2000,0.0420
+responsive,Trusted GR4J blend,2,0.3000,0.0367
+responsive,Trusted GR4J blend,3,0.3000,0.0545
+responsive,Trusted GR4J blend,4,0.3000,0.0322
+responsive,Trusted ratio,0,0.3000,0.0432
+responsive,Trusted ratio,1,0.3000,0.0324
+responsive,Trusted ratio,2,0.4000,0.0388
+responsive,Trusted ratio,3,0.4000,0.0573
+responsive,Trusted ratio,4,0.3000,0.0338

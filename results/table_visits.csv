@@ -1,0 +1,7 @@
+method,visits,gain,low,high,catchments
+Trusted GR4J blend,fixed,0.0317,0.0157,0.0516,199
+Trusted GR4J blend,responsive,0.0283,0.0051,0.0624,199
+Trusted GR4J blend,responsive minus fixed,0.0025,-0.0068,0.0143,199
+Trusted ratio,fixed,0.0383,0.0152,0.0714,199
+Trusted ratio,responsive,0.0246,0.0057,0.0643,199
+Trusted ratio,responsive minus fixed,-0.0045,-0.0125,0.0045,199

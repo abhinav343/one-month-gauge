@@ -18,15 +18,21 @@ I tested this on 203 catchments in peninsular India. Each was treated as if it h
 
 ![Scores with and without a gauge](figures/ungauged.png)
 
-The score is the Kling-Gupta efficiency (KGE): 1 is perfect, and always guessing the river's true mean gives -0.41.
+**4. Every model makes floods too small.** The highest day of the year is underestimated by 37% (95% range 29% to 44%), even though the timing is right about 7 times in 10. Even a model trained on 23 years of the river's own records underestimates it by 36%. The month in August helps a little: the error in the total of the highest 2% of days falls from 31% to 27% (the typical river improves by 4 points, 2 to 8).
+
+![Size of the yearly peak](figures/floods.png)
+
+**5. Watching the weather to pick the days did not help.** I expected five visits made when the model says the river is high to beat five fixed dates. They came out the same: 0.00 (-0.01 to 0.01). So fixed dates, which are easier to plan, are fine.
+
+The score in points 1, 2, 3 and 5 is the Kling-Gupta efficiency (KGE): 1 is perfect, and always guessing the river's true mean gives -0.41.
 
 ## What to be careful about
 
-- **The planned method failed.** I first wrote down a Bayesian correction, and it gave no gain: -0.01 (-0.14 to 0.09). The rule above replaced it after I had seen that. It was learned only on other rivers and earlier years, but it is not a clean test of a plan made in advance. The [design document](docs/design.md) lists every change.
+- **The planned method failed.** I first wrote down a Bayesian correction, and it gave no gain: -0.01 (-0.14 to 0.09). The rule above replaced it after I had seen that. It was learned only on other rivers and earlier years, but it is not a clean test of a plan made in advance. The [design document](docs/design.md) lists every change. Points 4 and 5 came later, with a [plan committed before any of their results](docs/design-next-steps.md).
 - **The method matters.** I tried two forms of the rule from two starting points, and fine-tuning the LSTM. In August they gained between 0.03 and 0.09. Fine-tuning also gained a little in February, 0.02 (0.01 to 0.03), starting from the weaker LSTM. All are in `results/main_result.csv`.
 - **It does not help every river.** With August measurements, 62% of rivers got better and 38% got worse. Nearly all the gain is in rivers the models predict badly (0.19, against 0.01 for the rest), and it is hard to tell in advance which those are.
 - **There are only 15 river systems,** and they are very unequal in size. The ranges account for that, but not for the luck of training the models once more.
-- **It is about overall flow, not floods.** Peaks were not tested separately.
+- **Do not use this for flood warnings.** See point 4. The models were tuned for overall flow, and I did not tune them again for peaks.
 - **The records are imperfect.** Of 242 catchments I removed 15 where more water leaves than falls as rain, 7 whose published areas disagree, and 17 with too little test data. Many rivers are dammed, and dam releases are not in the data.
 - **The rainfall is measured rainfall.** A real forecast would have to use predicted rain and would do worse.
 
@@ -51,6 +57,7 @@ It is chosen on other rivers, using predictions from models that never saw them.
 | GR4J water balance model | `src/one_month_gauge/gr4j.py` |
 | How far to believe a campaign | `src/one_month_gauge/trust.py` |
 | The planned correction that failed | `src/one_month_gauge/correct.py` |
+| Flood scores, and choosing visit days | `src/one_month_gauge/peaks.py` |
 | Every choice in one place | `src/one_month_gauge/config.py` |
 | Scores behind each number | `results/` |
 
@@ -66,6 +73,7 @@ uv run python scripts/train_lstm.py     # 28 models; add 0/2 and 1/2 to split ov
 uv run python scripts/evaluate.py       # baselines and the planned correction
 uv run python scripts/learn_trust.py    # the partial-belief rule
 uv run python scripts/finetune.py       # comparison: fine-tuning the LSTM
+uv run python scripts/next_steps.py     # flood peaks and visit days
 uv run python scripts/summarise.py
 uv run python scripts/figures.py
 ```
@@ -80,4 +88,4 @@ I did not find a study that leaves out whole Indian river systems and compares m
 
 **Data:** CAMELS-IND v2.2, Mangukiya et al. (2025), [Zenodo](https://doi.org/10.5281/zenodo.14999580), CC BY 4.0. Flow records come from India-WRIS. **GR4J:** Perrin et al. (2003). **LSTM setup:** after Kratzert et al. (2019).
 
-**Next steps:** test flood peaks, use forecast rain, and choose the visit days while the monsoon is running instead of in advance.
+**Next steps:** use forecast rain, and train a model for floods directly.
