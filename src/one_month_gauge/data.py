@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import hashlib
-import urllib.request
 import zipfile
 from dataclasses import dataclass
 
@@ -10,6 +9,7 @@ import numpy as np
 import pandas as pd
 
 from . import config as C
+from .fetch import fetch
 
 
 def download() -> None:
@@ -18,7 +18,7 @@ def download() -> None:
     C.DATA.mkdir(parents=True, exist_ok=True)
     z = C.DATA / "camels_ind.zip"
     print("Downloading CAMELS-IND (178 MB) from Zenodo ...")
-    urllib.request.urlretrieve(C.ZENODO, z)
+    fetch(C.ZENODO, z)
     got = hashlib.md5(z.read_bytes()).hexdigest()
     if got != C.ZENODO_MD5:
         raise RuntimeError(f"checksum mismatch: {got}")

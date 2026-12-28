@@ -13,6 +13,7 @@ dependencies = [
   "numba>=0.61",
   "matplotlib>=3.10",
   "lightgbm>=4.5",
+  "scikit-learn>=1.6",  # needed by LightGBM's regressor
 ]
 
 [dependency-groups]
