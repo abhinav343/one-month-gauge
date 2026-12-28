@@ -1,7 +1,7 @@
 model,score,median,low,high,catchments
-"Average of LSTM, LightGBM and GR4J",kge,0.4168,0.3125,0.5359,203
-"Average of LSTM, LightGBM and GR4J",nse,0.4515,0.3081,0.5531,203
-"Average of LSTM, LightGBM and GR4J",volume_error,0.2721,0.2337,0.3609,203
+"Average of LSTM, LightGBM and GR4J",kge,0.4218,0.3122,0.5335,203
+"Average of LSTM, LightGBM and GR4J",nse,0.4517,0.3237,0.5570,203
+"Average of LSTM, LightGBM and GR4J",volume_error,0.2837,0.2354,0.3594,203
 GR4J fitted to this river's 1981-2004 record,kge,0.5261,0.3285,0.6204,200
 GR4J fitted to this river's 1981-2004 record,nse,0.4259,0.2387,0.5644,200
 GR4J fitted to this river's 1981-2004 record,volume_error,0.2330,0.1745,0.3135,200
@@ -14,9 +14,9 @@ LSTM,volume_error,0.3581,0.3157,0.4044,203
 LSTM trained on this river's 1981-2004 record,kge,0.5248,0.4219,0.5923,203
 LSTM trained on this river's 1981-2004 record,nse,0.4551,0.3610,0.5616,203
 LSTM trained on this river's 1981-2004 record,volume_error,0.1898,0.1494,0.2698,203
-LightGBM,kge,0.4001,0.2942,0.5309,203
-LightGBM,nse,0.4133,0.2470,0.5238,203
-LightGBM,volume_error,0.3339,0.2409,0.4299,203
+LightGBM,kge,0.4046,0.3136,0.5439,203
+LightGBM,nse,0.4283,0.2528,0.5159,203
+LightGBM,volume_error,0.3332,0.2398,0.4392,203
 Nearest gauge,kge,-0.1493,-0.3650,0.0605,203
 Nearest gauge,nse,-0.6204,-1.1728,-0.2456,203
 Nearest gauge,volume_error,0.5311,0.4082,0.7458,203

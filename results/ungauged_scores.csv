@@ -1868,167 +1868,167 @@ catchment,system,model,score,value
 3105,3,LightGBM,kge,0.5205
 3109,3,LightGBM,kge,-1.3661
 3110,3,LightGBM,kge,-0.7212
-4003,4,LightGBM,kge,0.0808
-4004,4,LightGBM,kge,0.3920
-4005,4,LightGBM,kge,0.3009
-4006,4,LightGBM,kge,0.4857
-4007,4,LightGBM,kge,0.2342
-4012,4,LightGBM,kge,0.5299
-4013,4,LightGBM,kge,0.4439
-4015,4,LightGBM,kge,-0.1743
-4016,4,LightGBM,kge,0.5494
-4017,4,LightGBM,kge,0.0219
-4021,4,LightGBM,kge,0.3606
-4022,4,LightGBM,kge,0.6557
-4023,4,LightGBM,kge,-0.1273
-4025,4,LightGBM,kge,-0.1998
-4026,4,LightGBM,kge,0.0804
-4028,4,LightGBM,kge,0.3330
-4030,4,LightGBM,kge,0.7507
-4031,4,LightGBM,kge,0.4317
-4032,4,LightGBM,kge,0.2830
-4038,4,LightGBM,kge,-0.1729
-4041,4,LightGBM,kge,-1.3634
-4044,4,LightGBM,kge,0.1944
-4049,4,LightGBM,kge,0.4890
-4050,4,LightGBM,kge,0.7706
-4054,4,LightGBM,kge,-0.3042
-4055,4,LightGBM,kge,0.4544
-4057,4,LightGBM,kge,0.3328
-4060,4,LightGBM,kge,0.3719
-4061,4,LightGBM,kge,0.1525
-4062,4,LightGBM,kge,0.3408
-4064,4,LightGBM,kge,0.7145
-5001,5,LightGBM,kge,0.2908
-5002,5,LightGBM,kge,0.3468
-5004,5,LightGBM,kge,-1.1698
-5005,5,LightGBM,kge,-11.2701
-5007,5,LightGBM,kge,-0.0403
-5008,5,LightGBM,kge,0.2805
-5010,5,LightGBM,kge,0.7153
-5012,5,LightGBM,kge,0.3409
-5014,5,LightGBM,kge,-5.0374
-5015,5,LightGBM,kge,-0.0107
-5017,5,LightGBM,kge,0.4091
-5018,5,LightGBM,kge,-3.1202
-5021,5,LightGBM,kge,-0.2037
-5022,5,LightGBM,kge,-0.6148
-5023,5,LightGBM,kge,-21.7260
-5024,5,LightGBM,kge,0.4238
-5025,5,LightGBM,kge,-34.6345
-5027,5,LightGBM,kge,0.3409
-5028,5,LightGBM,kge,0.5023
-5029,5,LightGBM,kge,0.2499
-6001,6,LightGBM,kge,0.7352
-6006,6,LightGBM,kge,0.7072
-6007,6,LightGBM,kge,0.6290
-6008,6,LightGBM,kge,0.7397
-7001,7,LightGBM,kge,0.4983
-7002,7,LightGBM,kge,0.5801
-7005,7,LightGBM,kge,0.8510
-7007,7,LightGBM,kge,0.7801
-7008,7,LightGBM,kge,0.3035
-7009,7,LightGBM,kge,0.3036
-7015,7,LightGBM,kge,0.8123
-8001,8,LightGBM,kge,-0.9577
-8003,8,LightGBM,kge,-0.1056
-8005,8,LightGBM,kge,0.4671
-8006,8,LightGBM,kge,0.8367
-8009,8,LightGBM,kge,-0.0571
-8011,8,LightGBM,kge,0.7094
-8013,8,LightGBM,kge,0.7552
-8016,8,LightGBM,kge,0.5965
-8020,8,LightGBM,kge,0.6135
-8021,8,LightGBM,kge,0.6795
-8023,8,LightGBM,kge,-0.5049
-8028,8,LightGBM,kge,0.5998
-8029,8,LightGBM,kge,0.6286
-8030,8,LightGBM,kge,0.6711
-8031,8,LightGBM,kge,0.5394
-8034,8,LightGBM,kge,0.7774
-8036,8,LightGBM,kge,0.7698
-8038,8,LightGBM,kge,0.7687
-9001,9,LightGBM,kge,-0.1234
-9002,9,LightGBM,kge,0.3624
-9005,9,LightGBM,kge,-7.7686
-9008,9,LightGBM,kge,0.3492
-9011,9,LightGBM,kge,-68.5168
-9012,9,LightGBM,kge,-12.4302
-10004,10,LightGBM,kge,0.3229
-10005,10,LightGBM,kge,0.2917
-10008,10,LightGBM,kge,0.6503
-10010,10,LightGBM,kge,0.2464
-10011,10,LightGBM,kge,0.4033
-10013,10,LightGBM,kge,0.1321
-10014,10,LightGBM,kge,-0.1377
-11001,11,LightGBM,kge,-0.6531
-11006,11,LightGBM,kge,0.5309
-11007,11,LightGBM,kge,-0.4538
-11010,11,LightGBM,kge,0.6525
-12004,12,LightGBM,kge,0.6515
-12006,12,LightGBM,kge,0.6067
-12009,12,LightGBM,kge,0.3891
-12012,12,LightGBM,kge,0.1239
-12015,12,LightGBM,kge,0.5337
-12016,12,LightGBM,kge,0.4491
-12018,12,LightGBM,kge,0.1893
-12020,12,LightGBM,kge,0.2116
-12025,12,LightGBM,kge,0.8447
-12026,12,LightGBM,kge,0.7750
-12029,12,LightGBM,kge,0.4001
-12035,12,LightGBM,kge,0.6284
-12036,12,LightGBM,kge,0.6858
-12038,12,LightGBM,kge,0.4413
-12043,12,LightGBM,kge,0.7278
-12046,12,LightGBM,kge,0.5187
-13004,13,LightGBM,kge,0.2149
-13008,13,LightGBM,kge,0.5757
-13010,13,LightGBM,kge,0.6370
-13016,13,LightGBM,kge,0.6453
-13025,13,LightGBM,kge,0.7272
-14003,14,LightGBM,kge,0.6718
-14004,14,LightGBM,kge,0.6909
-14008,14,LightGBM,kge,0.5263
-14009,14,LightGBM,kge,0.3857
-14011,14,LightGBM,kge,0.6111
-14012,14,LightGBM,kge,0.7206
-14014,14,LightGBM,kge,0.5876
-14015,14,LightGBM,kge,0.4345
-15001,15,LightGBM,kge,0.8770
-15003,15,LightGBM,kge,-0.0092
-15005,15,LightGBM,kge,0.7166
-15006,15,LightGBM,kge,0.7831
-15007,15,LightGBM,kge,0.2942
-15009,15,LightGBM,kge,0.7444
-15010,15,LightGBM,kge,0.5404
-15012,15,LightGBM,kge,0.7897
-15013,15,LightGBM,kge,0.7479
-15014,15,LightGBM,kge,0.7152
-15016,15,LightGBM,kge,0.4998
-15017,15,LightGBM,kge,0.4247
-15018,15,LightGBM,kge,-1.5383
-15020,15,LightGBM,kge,0.2105
-15021,15,LightGBM,kge,0.7073
-15022,15,LightGBM,kge,0.6983
-15030,15,LightGBM,kge,0.4267
-15031,15,LightGBM,kge,-1.3407
-16001,16,LightGBM,kge,0.4626
-16004,16,LightGBM,kge,0.1322
-16007,16,LightGBM,kge,0.4505
-16012,16,LightGBM,kge,0.5863
-16014,16,LightGBM,kge,0.6116
-17001,17,LightGBM,kge,-0.6796
-17003,17,LightGBM,kge,-0.2422
-17005,17,LightGBM,kge,-3.0007
-17006,17,LightGBM,kge,-0.0220
-17007,17,LightGBM,kge,-40.4592
-17009,17,LightGBM,kge,-0.2426
-17011,17,LightGBM,kge,0.4575
-17012,17,LightGBM,kge,0.3324
-17015,17,LightGBM,kge,-19.0297
-17019,17,LightGBM,kge,0.0522
-17022,17,LightGBM,kge,-3.5255
-17024,17,LightGBM,kge,-1.6554
+4003,4,LightGBM,kge,0.0120
+4004,4,LightGBM,kge,0.3899
+4005,4,LightGBM,kge,0.2810
+4006,4,LightGBM,kge,0.3580
+4007,4,LightGBM,kge,0.2982
+4012,4,LightGBM,kge,0.5361
+4013,4,LightGBM,kge,0.4525
+4015,4,LightGBM,kge,-0.2428
+4016,4,LightGBM,kge,0.5790
+4017,4,LightGBM,kge,0.0042
+4021,4,LightGBM,kge,0.3407
+4022,4,LightGBM,kge,0.6351
+4023,4,LightGBM,kge,-0.2396
+4025,4,LightGBM,kge,-0.1984
+4026,4,LightGBM,kge,0.0328
+4028,4,LightGBM,kge,0.3859
+4030,4,LightGBM,kge,0.7752
+4031,4,LightGBM,kge,0.4446
+4032,4,LightGBM,kge,0.3170
+4038,4,LightGBM,kge,-0.3064
+4041,4,LightGBM,kge,-1.1763
+4044,4,LightGBM,kge,0.0464
+4049,4,LightGBM,kge,0.4516
+4050,4,LightGBM,kge,0.7935
+4054,4,LightGBM,kge,-0.2577
+4055,4,LightGBM,kge,0.4766
+4057,4,LightGBM,kge,0.4003
+4060,4,LightGBM,kge,0.3790
+4061,4,LightGBM,kge,0.1178
+4062,4,LightGBM,kge,0.3970
+4064,4,LightGBM,kge,0.7152
+5001,5,LightGBM,kge,0.3663
+5002,5,LightGBM,kge,0.4026
+5004,5,LightGBM,kge,-0.7238
+5005,5,LightGBM,kge,-10.0869
+5007,5,LightGBM,kge,0.0300
+5008,5,LightGBM,kge,0.2577
+5010,5,LightGBM,kge,0.6643
+5012,5,LightGBM,kge,0.3529
+5014,5,LightGBM,kge,-5.3544
+5015,5,LightGBM,kge,-0.0518
+5017,5,LightGBM,kge,0.4179
+5018,5,LightGBM,kge,-2.9338
+5021,5,LightGBM,kge,-0.1224
+5022,5,LightGBM,kge,-0.4618
+5023,5,LightGBM,kge,-21.1637
+5024,5,LightGBM,kge,0.4754
+5025,5,LightGBM,kge,-35.9263
+5027,5,LightGBM,kge,0.4046
+5028,5,LightGBM,kge,0.4971
+5029,5,LightGBM,kge,0.2367
+6001,6,LightGBM,kge,0.7478
+6006,6,LightGBM,kge,0.6812
+6007,6,LightGBM,kge,0.6478
+6008,6,LightGBM,kge,0.6975
+7001,7,LightGBM,kge,0.5516
+7002,7,LightGBM,kge,0.6002
+7005,7,LightGBM,kge,0.8225
+7007,7,LightGBM,kge,0.7814
+7008,7,LightGBM,kge,0.2595
+7009,7,LightGBM,kge,0.4095
+7015,7,LightGBM,kge,0.8369
+8001,8,LightGBM,kge,-1.1475
+8003,8,LightGBM,kge,-0.1313
+8005,8,LightGBM,kge,0.4801
+8006,8,LightGBM,kge,0.8395
+8009,8,LightGBM,kge,0.0148
+8011,8,LightGBM,kge,0.7673
+8013,8,LightGBM,kge,0.6936
+8016,8,LightGBM,kge,0.6036
+8020,8,LightGBM,kge,0.5518
+8021,8,LightGBM,kge,0.7089
+8023,8,LightGBM,kge,-0.3470
+8028,8,LightGBM,kge,0.6299
+8029,8,LightGBM,kge,0.6228
+8030,8,LightGBM,kge,0.6687
+8031,8,LightGBM,kge,0.5462
+8034,8,LightGBM,kge,0.7485
+8036,8,LightGBM,kge,0.6912
+8038,8,LightGBM,kge,0.7290
+9001,9,LightGBM,kge,-0.0927
+9002,9,LightGBM,kge,0.4564
+9005,9,LightGBM,kge,-8.4355
+9008,9,LightGBM,kge,0.4473
+9011,9,LightGBM,kge,-60.9543
+9012,9,LightGBM,kge,-11.5748
+10004,10,LightGBM,kge,0.3526
+10005,10,LightGBM,kge,0.3460
+10008,10,LightGBM,kge,0.6055
+10010,10,LightGBM,kge,0.2827
+10011,10,LightGBM,kge,0.3841
+10013,10,LightGBM,kge,0.2395
+10014,10,LightGBM,kge,0.0415
+11001,11,LightGBM,kge,-0.6235
+11006,11,LightGBM,kge,0.5077
+11007,11,LightGBM,kge,-0.4476
+11010,11,LightGBM,kge,0.6660
+12004,12,LightGBM,kge,0.6554
+12006,12,LightGBM,kge,0.6237
+12009,12,LightGBM,kge,0.4109
+12012,12,LightGBM,kge,0.1797
+12015,12,LightGBM,kge,0.5417
+12016,12,LightGBM,kge,0.4525
+12018,12,LightGBM,kge,0.1832
+12020,12,LightGBM,kge,0.1741
+12025,12,LightGBM,kge,0.7822
+12026,12,LightGBM,kge,0.7670
+12029,12,LightGBM,kge,0.3655
+12035,12,LightGBM,kge,0.5920
+12036,12,LightGBM,kge,0.6961
+12038,12,LightGBM,kge,0.4403
+12043,12,LightGBM,kge,0.6999
+12046,12,LightGBM,kge,0.4806
+13004,13,LightGBM,kge,0.1875
+13008,13,LightGBM,kge,0.5599
+13010,13,LightGBM,kge,0.6415
+13016,13,LightGBM,kge,0.6228
+13025,13,LightGBM,kge,0.7321
+14003,14,LightGBM,kge,0.6074
+14004,14,LightGBM,kge,0.6961
+14008,14,LightGBM,kge,0.5725
+14009,14,LightGBM,kge,0.3633
+14011,14,LightGBM,kge,0.5624
+14012,14,LightGBM,kge,0.7014
+14014,14,LightGBM,kge,0.5629
+14015,14,LightGBM,kge,0.4229
+15001,15,LightGBM,kge,0.8109
+15003,15,LightGBM,kge,-0.0233
+15005,15,LightGBM,kge,0.7476
+15006,15,LightGBM,kge,0.7406
+15007,15,LightGBM,kge,0.3136
+15009,15,LightGBM,kge,0.8904
+15010,15,LightGBM,kge,0.6273
+15012,15,LightGBM,kge,0.7444
+15013,15,LightGBM,kge,0.7188
+15014,15,LightGBM,kge,0.6686
+15016,15,LightGBM,kge,0.4644
+15017,15,LightGBM,kge,0.3853
+15018,15,LightGBM,kge,-1.2669
+15020,15,LightGBM,kge,0.1244
+15021,15,LightGBM,kge,0.6529
+15022,15,LightGBM,kge,0.7253
+15030,15,LightGBM,kge,0.4299
+15031,15,LightGBM,kge,-1.4186
+16001,16,LightGBM,kge,0.4447
+16004,16,LightGBM,kge,0.1235
+16007,16,LightGBM,kge,0.3726
+16012,16,LightGBM,kge,0.5114
+16014,16,LightGBM,kge,0.6688
+17001,17,LightGBM,kge,-0.3497
+17003,17,LightGBM,kge,-0.1001
+17005,17,LightGBM,kge,-2.6877
+17006,17,LightGBM,kge,-0.0749
+17007,17,LightGBM,kge,-36.6929
+17009,17,LightGBM,kge,-0.2074
+17011,17,LightGBM,kge,0.2876
+17012,17,LightGBM,kge,0.4512
+17015,17,LightGBM,kge,-18.7148
+17019,17,LightGBM,kge,0.0142
+17022,17,LightGBM,kge,-3.2959
+17024,17,LightGBM,kge,-1.5873
 3002,3,LightGBM,nse,0.3924
 3005,3,LightGBM,nse,0.8303
 3008,3,LightGBM,nse,0.8337
@@ -2071,167 +2071,167 @@ catchment,system,model,score,value
 3105,3,LightGBM,nse,0.4721
 3109,3,LightGBM,nse,-0.7500
 3110,3,LightGBM,nse,-0.3660
-4003,4,LightGBM,nse,0.3253
-4004,4,LightGBM,nse,0.4685
-4005,4,LightGBM,nse,0.2699
-4006,4,LightGBM,nse,0.6593
-4007,4,LightGBM,nse,0.2904
-4012,4,LightGBM,nse,0.3933
-4013,4,LightGBM,nse,0.2016
-4015,4,LightGBM,nse,-1.0434
-4016,4,LightGBM,nse,0.5750
-4017,4,LightGBM,nse,0.2614
-4021,4,LightGBM,nse,0.5373
-4022,4,LightGBM,nse,0.7339
-4023,4,LightGBM,nse,0.1824
-4025,4,LightGBM,nse,-1.5237
-4026,4,LightGBM,nse,0.3591
-4028,4,LightGBM,nse,0.5158
-4030,4,LightGBM,nse,0.7079
-4031,4,LightGBM,nse,0.4597
-4032,4,LightGBM,nse,0.0631
-4038,4,LightGBM,nse,0.0415
-4041,4,LightGBM,nse,-7.3709
-4044,4,LightGBM,nse,-0.2533
-4049,4,LightGBM,nse,0.3584
-4050,4,LightGBM,nse,0.7549
-4054,4,LightGBM,nse,0.2179
-4055,4,LightGBM,nse,0.5852
-4057,4,LightGBM,nse,0.4005
-4060,4,LightGBM,nse,0.4024
-4061,4,LightGBM,nse,-0.0867
-4062,4,LightGBM,nse,0.3061
-4064,4,LightGBM,nse,0.5922
-5001,5,LightGBM,nse,0.0981
-5002,5,LightGBM,nse,0.1613
-5004,5,LightGBM,nse,-5.9722
-5005,5,LightGBM,nse,-16.7962
-5007,5,LightGBM,nse,-0.6180
-5008,5,LightGBM,nse,-0.3230
-5010,5,LightGBM,nse,0.6958
-5012,5,LightGBM,nse,-0.3490
-5014,5,LightGBM,nse,-11.9559
-5015,5,LightGBM,nse,0.0898
-5017,5,LightGBM,nse,0.6062
-5018,5,LightGBM,nse,-13.8768
-5021,5,LightGBM,nse,-2.7678
-5022,5,LightGBM,nse,-1.7572
-5023,5,LightGBM,nse,-35.8018
-5024,5,LightGBM,nse,0.3880
-5025,5,LightGBM,nse,-324.5610
-5027,5,LightGBM,nse,-0.1704
-5028,5,LightGBM,nse,0.3095
-5029,5,LightGBM,nse,-0.3651
-6001,6,LightGBM,nse,0.7294
-6006,6,LightGBM,nse,0.7868
-6007,6,LightGBM,nse,0.6690
-6008,6,LightGBM,nse,0.7733
-7001,7,LightGBM,nse,0.4512
-7002,7,LightGBM,nse,0.7023
-7005,7,LightGBM,nse,0.7082
-7007,7,LightGBM,nse,0.7632
-7008,7,LightGBM,nse,0.2702
-7009,7,LightGBM,nse,0.1066
-7015,7,LightGBM,nse,0.7135
-8001,8,LightGBM,nse,-2.0002
-8003,8,LightGBM,nse,0.2498
-8005,8,LightGBM,nse,0.4782
-8006,8,LightGBM,nse,0.8381
-8009,8,LightGBM,nse,-0.3140
-8011,8,LightGBM,nse,0.7046
-8013,8,LightGBM,nse,0.7777
-8016,8,LightGBM,nse,0.7065
-8020,8,LightGBM,nse,0.5954
-8021,8,LightGBM,nse,0.5842
-8023,8,LightGBM,nse,-1.5922
-8028,8,LightGBM,nse,0.6499
-8029,8,LightGBM,nse,0.7115
-8030,8,LightGBM,nse,0.4895
-8031,8,LightGBM,nse,0.6135
-8034,8,LightGBM,nse,0.8070
-8036,8,LightGBM,nse,0.6950
-8038,8,LightGBM,nse,0.7132
-9001,9,LightGBM,nse,0.1137
-9002,9,LightGBM,nse,0.3274
-9005,9,LightGBM,nse,-12.2623
-9008,9,LightGBM,nse,0.3306
-9011,9,LightGBM,nse,-292.9112
-9012,9,LightGBM,nse,-14.4426
-10004,10,LightGBM,nse,0.4563
-10005,10,LightGBM,nse,0.1744
-10008,10,LightGBM,nse,0.4667
-10010,10,LightGBM,nse,0.4133
-10011,10,LightGBM,nse,-0.0306
-10013,10,LightGBM,nse,-0.2663
-10014,10,LightGBM,nse,-1.6426
-11001,11,LightGBM,nse,0.1485
-11006,11,LightGBM,nse,0.4011
-11007,11,LightGBM,nse,-0.5018
-11010,11,LightGBM,nse,0.3138
-12004,12,LightGBM,nse,0.6425
-12006,12,LightGBM,nse,0.6321
-12009,12,LightGBM,nse,0.4565
-12012,12,LightGBM,nse,0.2898
-12015,12,LightGBM,nse,0.3937
-12016,12,LightGBM,nse,0.4702
-12018,12,LightGBM,nse,0.4728
-12020,12,LightGBM,nse,0.1639
-12025,12,LightGBM,nse,0.7593
-12026,12,LightGBM,nse,0.7800
-12029,12,LightGBM,nse,0.4436
-12035,12,LightGBM,nse,0.4087
-12036,12,LightGBM,nse,0.6246
-12038,12,LightGBM,nse,0.5618
-12043,12,LightGBM,nse,0.7003
-12046,12,LightGBM,nse,0.7006
-13004,13,LightGBM,nse,0.4442
-13008,13,LightGBM,nse,0.5245
-13010,13,LightGBM,nse,0.7192
-13016,13,LightGBM,nse,0.6309
-13025,13,LightGBM,nse,0.6926
-14003,14,LightGBM,nse,0.6800
-14004,14,LightGBM,nse,0.7215
-14008,14,LightGBM,nse,0.5957
-14009,14,LightGBM,nse,0.5078
-14011,14,LightGBM,nse,0.6430
-14012,14,LightGBM,nse,0.7813
-14014,14,LightGBM,nse,0.5649
-14015,14,LightGBM,nse,0.4337
-15001,15,LightGBM,nse,0.8130
-15003,15,LightGBM,nse,-0.0553
-15005,15,LightGBM,nse,0.6562
-15006,15,LightGBM,nse,0.6927
-15007,15,LightGBM,nse,0.3647
-15009,15,LightGBM,nse,0.7402
-15010,15,LightGBM,nse,0.3406
-15012,15,LightGBM,nse,0.6907
-15013,15,LightGBM,nse,0.7751
-15014,15,LightGBM,nse,0.6870
-15016,15,LightGBM,nse,0.5898
-15017,15,LightGBM,nse,0.6278
-15018,15,LightGBM,nse,-0.0191
-15020,15,LightGBM,nse,0.0046
-15021,15,LightGBM,nse,0.6966
-15022,15,LightGBM,nse,0.4856
-15030,15,LightGBM,nse,0.5238
-15031,15,LightGBM,nse,-2.2845
-16001,16,LightGBM,nse,0.5356
-16004,16,LightGBM,nse,0.2690
-16007,16,LightGBM,nse,0.4928
-16012,16,LightGBM,nse,0.7890
-16014,16,LightGBM,nse,0.4361
-17001,17,LightGBM,nse,-0.4236
-17003,17,LightGBM,nse,0.1420
-17005,17,LightGBM,nse,-2.9679
-17006,17,LightGBM,nse,0.1449
-17007,17,LightGBM,nse,-174.2859
-17009,17,LightGBM,nse,0.2470
-17011,17,LightGBM,nse,0.2157
-17012,17,LightGBM,nse,0.5317
-17015,17,LightGBM,nse,-43.8443
-17019,17,LightGBM,nse,-0.3590
-17022,17,LightGBM,nse,-5.9237
-17024,17,LightGBM,nse,-1.1011
+4003,4,LightGBM,nse,0.2677
+4004,4,LightGBM,nse,0.4725
+4005,4,LightGBM,nse,0.2478
+4006,4,LightGBM,nse,0.5848
+4007,4,LightGBM,nse,0.3347
+4012,4,LightGBM,nse,0.3058
+4013,4,LightGBM,nse,0.1860
+4015,4,LightGBM,nse,-1.1636
+4016,4,LightGBM,nse,0.6103
+4017,4,LightGBM,nse,0.2488
+4021,4,LightGBM,nse,0.5368
+4022,4,LightGBM,nse,0.7271
+4023,4,LightGBM,nse,0.1634
+4025,4,LightGBM,nse,-1.4297
+4026,4,LightGBM,nse,0.3166
+4028,4,LightGBM,nse,0.5340
+4030,4,LightGBM,nse,0.7162
+4031,4,LightGBM,nse,0.4841
+4032,4,LightGBM,nse,0.0347
+4038,4,LightGBM,nse,0.0578
+4041,4,LightGBM,nse,-6.6793
+4044,4,LightGBM,nse,-0.5421
+4049,4,LightGBM,nse,0.3341
+4050,4,LightGBM,nse,0.7745
+4054,4,LightGBM,nse,0.2881
+4055,4,LightGBM,nse,0.6177
+4057,4,LightGBM,nse,0.3773
+4060,4,LightGBM,nse,0.4225
+4061,4,LightGBM,nse,-0.0809
+4062,4,LightGBM,nse,0.3295
+4064,4,LightGBM,nse,0.5597
+5001,5,LightGBM,nse,0.1011
+5002,5,LightGBM,nse,0.2247
+5004,5,LightGBM,nse,-3.8520
+5005,5,LightGBM,nse,-15.7486
+5007,5,LightGBM,nse,-0.5420
+5008,5,LightGBM,nse,-0.5345
+5010,5,LightGBM,nse,0.6971
+5012,5,LightGBM,nse,-0.3311
+5014,5,LightGBM,nse,-11.5755
+5015,5,LightGBM,nse,0.0477
+5017,5,LightGBM,nse,0.6019
+5018,5,LightGBM,nse,-12.6106
+5021,5,LightGBM,nse,-2.3717
+5022,5,LightGBM,nse,-1.4485
+5023,5,LightGBM,nse,-38.8945
+5024,5,LightGBM,nse,0.3742
+5025,5,LightGBM,nse,-308.6977
+5027,5,LightGBM,nse,-0.0003
+5028,5,LightGBM,nse,0.2988
+5029,5,LightGBM,nse,-0.3782
+6001,6,LightGBM,nse,0.7332
+6006,6,LightGBM,nse,0.7811
+6007,6,LightGBM,nse,0.6720
+6008,6,LightGBM,nse,0.7634
+7001,7,LightGBM,nse,0.4736
+7002,7,LightGBM,nse,0.6798
+7005,7,LightGBM,nse,0.7058
+7007,7,LightGBM,nse,0.7541
+7008,7,LightGBM,nse,0.2002
+7009,7,LightGBM,nse,0.2177
+7015,7,LightGBM,nse,0.7230
+8001,8,LightGBM,nse,-2.5929
+8003,8,LightGBM,nse,0.3135
+8005,8,LightGBM,nse,0.4856
+8006,8,LightGBM,nse,0.8434
+8009,8,LightGBM,nse,-0.0429
+8011,8,LightGBM,nse,0.7320
+8013,8,LightGBM,nse,0.7608
+8016,8,LightGBM,nse,0.7152
+8020,8,LightGBM,nse,0.5956
+8021,8,LightGBM,nse,0.6108
+8023,8,LightGBM,nse,-1.1980
+8028,8,LightGBM,nse,0.6919
+8029,8,LightGBM,nse,0.7012
+8030,8,LightGBM,nse,0.4868
+8031,8,LightGBM,nse,0.6180
+8034,8,LightGBM,nse,0.8053
+8036,8,LightGBM,nse,0.6708
+8038,8,LightGBM,nse,0.7073
+9001,9,LightGBM,nse,0.0952
+9002,9,LightGBM,nse,0.3453
+9005,9,LightGBM,nse,-13.5213
+9008,9,LightGBM,nse,0.2608
+9011,9,LightGBM,nse,-249.2945
+9012,9,LightGBM,nse,-12.9054
+10004,10,LightGBM,nse,0.4658
+10005,10,LightGBM,nse,0.0435
+10008,10,LightGBM,nse,0.4347
+10010,10,LightGBM,nse,0.4470
+10011,10,LightGBM,nse,-0.0345
+10013,10,LightGBM,nse,0.0178
+10014,10,LightGBM,nse,-1.2199
+11001,11,LightGBM,nse,0.2448
+11006,11,LightGBM,nse,0.4007
+11007,11,LightGBM,nse,-0.2563
+11010,11,LightGBM,nse,0.3688
+12004,12,LightGBM,nse,0.6485
+12006,12,LightGBM,nse,0.6065
+12009,12,LightGBM,nse,0.4877
+12012,12,LightGBM,nse,0.3138
+12015,12,LightGBM,nse,0.3580
+12016,12,LightGBM,nse,0.4549
+12018,12,LightGBM,nse,0.4780
+12020,12,LightGBM,nse,0.1265
+12025,12,LightGBM,nse,0.7496
+12026,12,LightGBM,nse,0.7678
+12029,12,LightGBM,nse,0.4512
+12035,12,LightGBM,nse,0.4056
+12036,12,LightGBM,nse,0.6121
+12038,12,LightGBM,nse,0.5513
+12043,12,LightGBM,nse,0.7131
+12046,12,LightGBM,nse,0.6592
+13004,13,LightGBM,nse,0.4283
+13008,13,LightGBM,nse,0.4946
+13010,13,LightGBM,nse,0.7000
+13016,13,LightGBM,nse,0.6228
+13025,13,LightGBM,nse,0.6810
+14003,14,LightGBM,nse,0.6588
+14004,14,LightGBM,nse,0.7209
+14008,14,LightGBM,nse,0.5916
+14009,14,LightGBM,nse,0.4948
+14011,14,LightGBM,nse,0.6323
+14012,14,LightGBM,nse,0.7699
+14014,14,LightGBM,nse,0.5610
+14015,14,LightGBM,nse,0.4286
+15001,15,LightGBM,nse,0.8124
+15003,15,LightGBM,nse,-0.0097
+15005,15,LightGBM,nse,0.6689
+15006,15,LightGBM,nse,0.7055
+15007,15,LightGBM,nse,0.4040
+15009,15,LightGBM,nse,0.8182
+15010,15,LightGBM,nse,0.4616
+15012,15,LightGBM,nse,0.6898
+15013,15,LightGBM,nse,0.7395
+15014,15,LightGBM,nse,0.6798
+15016,15,LightGBM,nse,0.5776
+15017,15,LightGBM,nse,0.5821
+15018,15,LightGBM,nse,-0.0306
+15020,15,LightGBM,nse,0.0277
+15021,15,LightGBM,nse,0.6635
+15022,15,LightGBM,nse,0.4916
+15030,15,LightGBM,nse,0.5400
+15031,15,LightGBM,nse,-2.5574
+16001,16,LightGBM,nse,0.5159
+16004,16,LightGBM,nse,0.3343
+16007,16,LightGBM,nse,0.5114
+16012,16,LightGBM,nse,0.7980
+16014,16,LightGBM,nse,0.5255
+17001,17,LightGBM,nse,-0.2295
+17003,17,LightGBM,nse,0.1317
+17005,17,LightGBM,nse,-1.9796
+17006,17,LightGBM,nse,0.1161
+17007,17,LightGBM,nse,-135.9937
+17009,17,LightGBM,nse,0.5067
+17011,17,LightGBM,nse,0.1991
+17012,17,LightGBM,nse,0.6665
+17015,17,LightGBM,nse,-40.4180
+17019,17,LightGBM,nse,-0.2120
+17022,17,LightGBM,nse,-4.2812
+17024,17,LightGBM,nse,-0.8429
 3002,3,LightGBM,volume_error,0.5064
 3005,3,LightGBM,volume_error,0.0484
 3008,3,LightGBM,volume_error,0.4126
@@ -2274,167 +2274,167 @@ catchment,system,model,score,value
 3105,3,LightGBM,volume_error,0.0776
 3109,3,LightGBM,volume_error,2.2489
 3110,3,LightGBM,volume_error,1.6181
-4003,4,LightGBM,volume_error,0.6039
-4004,4,LightGBM,volume_error,0.0222
-4005,4,LightGBM,volume_error,0.4917
-4006,4,LightGBM,volume_error,0.1997
-4007,4,LightGBM,volume_error,0.4816
-4012,4,LightGBM,volume_error,0.2935
-4013,4,LightGBM,volume_error,0.0012
-4015,4,LightGBM,volume_error,0.7498
-4016,4,LightGBM,volume_error,0.3740
-4017,4,LightGBM,volume_error,0.5991
-4021,4,LightGBM,volume_error,0.3468
-4022,4,LightGBM,volume_error,0.2254
-4023,4,LightGBM,volume_error,0.8111
-4025,4,LightGBM,volume_error,0.8057
-4026,4,LightGBM,volume_error,0.6276
-4028,4,LightGBM,volume_error,0.4284
-4030,4,LightGBM,volume_error,0.0780
-4031,4,LightGBM,volume_error,0.0733
-4032,4,LightGBM,volume_error,0.1091
-4038,4,LightGBM,volume_error,1.1008
-4041,4,LightGBM,volume_error,1.1824
-4044,4,LightGBM,volume_error,0.6136
-4049,4,LightGBM,volume_error,0.0223
-4050,4,LightGBM,volume_error,0.1928
-4054,4,LightGBM,volume_error,1.2592
-4055,4,LightGBM,volume_error,0.1386
-4057,4,LightGBM,volume_error,0.3438
-4060,4,LightGBM,volume_error,0.4798
-4061,4,LightGBM,volume_error,0.6875
-4062,4,LightGBM,volume_error,0.0619
-4064,4,LightGBM,volume_error,0.0982
-5001,5,LightGBM,volume_error,0.5355
-5002,5,LightGBM,volume_error,0.3378
-5004,5,LightGBM,volume_error,1.2531
-5005,5,LightGBM,volume_error,11.9082
-5007,5,LightGBM,volume_error,0.7435
-5008,5,LightGBM,volume_error,0.0679
-5010,5,LightGBM,volume_error,0.1417
-5012,5,LightGBM,volume_error,0.0924
-5014,5,LightGBM,volume_error,5.4167
-5015,5,LightGBM,volume_error,0.4732
-5017,5,LightGBM,volume_error,0.3614
-5018,5,LightGBM,volume_error,3.5155
-5021,5,LightGBM,volume_error,0.2152
-5022,5,LightGBM,volume_error,1.3897
-5023,5,LightGBM,volume_error,22.2330
-5024,5,LightGBM,volume_error,0.3018
-5025,5,LightGBM,volume_error,32.0517
-5027,5,LightGBM,volume_error,0.2391
-5028,5,LightGBM,volume_error,0.1534
-5029,5,LightGBM,volume_error,0.0438
-6001,6,LightGBM,volume_error,0.1135
-6006,6,LightGBM,volume_error,0.1404
-6007,6,LightGBM,volume_error,0.2604
-6008,6,LightGBM,volume_error,0.0471
-7001,7,LightGBM,volume_error,0.0155
-7002,7,LightGBM,volume_error,0.3720
-7005,7,LightGBM,volume_error,0.0341
-7007,7,LightGBM,volume_error,0.1476
-7008,7,LightGBM,volume_error,0.5720
-7009,7,LightGBM,volume_error,0.4911
-7015,7,LightGBM,volume_error,0.0438
-8001,8,LightGBM,volume_error,1.5312
-8003,8,LightGBM,volume_error,1.0549
-8005,8,LightGBM,volume_error,0.2178
-8006,8,LightGBM,volume_error,0.0581
-8009,8,LightGBM,volume_error,0.8637
-8011,8,LightGBM,volume_error,0.0125
-8013,8,LightGBM,volume_error,0.0367
-8016,8,LightGBM,volume_error,0.2599
-8020,8,LightGBM,volume_error,0.2425
-8021,8,LightGBM,volume_error,0.2515
-8023,8,LightGBM,volume_error,1.1012
-8028,8,LightGBM,volume_error,0.1552
-8029,8,LightGBM,volume_error,0.3146
-8030,8,LightGBM,volume_error,0.2123
-8031,8,LightGBM,volume_error,0.0645
-8034,8,LightGBM,volume_error,0.1132
-8036,8,LightGBM,volume_error,0.0384
-8038,8,LightGBM,volume_error,0.0591
-9001,9,LightGBM,volume_error,0.7753
-9002,9,LightGBM,volume_error,0.3148
-9005,9,LightGBM,volume_error,8.3005
-9008,9,LightGBM,volume_error,0.0577
-9011,9,LightGBM,volume_error,67.8026
-9012,9,LightGBM,volume_error,13.0908
-10004,10,LightGBM,volume_error,0.3674
-10005,10,LightGBM,volume_error,0.3202
-10008,10,LightGBM,volume_error,0.2241
-10010,10,LightGBM,volume_error,0.4353
-10011,10,LightGBM,volume_error,0.3837
-10013,10,LightGBM,volume_error,0.6528
-10014,10,LightGBM,volume_error,0.4353
-11001,11,LightGBM,volume_error,1.5839
-11006,11,LightGBM,volume_error,0.3508
-11007,11,LightGBM,volume_error,1.3227
-11010,11,LightGBM,volume_error,0.0862
-12004,12,LightGBM,volume_error,0.2409
-12006,12,LightGBM,volume_error,0.2368
-12009,12,LightGBM,volume_error,0.2139
-12012,12,LightGBM,volume_error,0.3819
-12015,12,LightGBM,volume_error,0.0805
-12016,12,LightGBM,volume_error,0.2208
-12018,12,LightGBM,volume_error,0.5492
-12020,12,LightGBM,volume_error,0.6856
-12025,12,LightGBM,volume_error,0.0806
-12026,12,LightGBM,volume_error,0.1512
-12029,12,LightGBM,volume_error,0.3291
-12035,12,LightGBM,volume_error,0.2490
-12036,12,LightGBM,volume_error,0.0427
-12038,12,LightGBM,volume_error,0.2878
-12043,12,LightGBM,volume_error,0.1746
-12046,12,LightGBM,volume_error,0.3339
-13004,13,LightGBM,volume_error,0.4451
-13008,13,LightGBM,volume_error,0.0818
-13010,13,LightGBM,volume_error,0.1590
-13016,13,LightGBM,volume_error,0.0067
-13025,13,LightGBM,volume_error,0.1643
-14003,14,LightGBM,volume_error,0.2894
-14004,14,LightGBM,volume_error,0.1604
-14008,14,LightGBM,volume_error,0.1684
-14009,14,LightGBM,volume_error,0.2295
-14011,14,LightGBM,volume_error,0.0846
-14012,14,LightGBM,volume_error,0.1188
-14014,14,LightGBM,volume_error,0.0509
-14015,14,LightGBM,volume_error,0.4314
-15001,15,LightGBM,volume_error,0.0531
-15003,15,LightGBM,volume_error,0.4232
-15005,15,LightGBM,volume_error,0.2322
-15006,15,LightGBM,volume_error,0.0114
-15007,15,LightGBM,volume_error,0.2780
-15009,15,LightGBM,volume_error,0.1754
-15010,15,LightGBM,volume_error,0.0397
-15012,15,LightGBM,volume_error,0.0268
-15013,15,LightGBM,volume_error,0.1921
-15014,15,LightGBM,volume_error,0.1200
-15016,15,LightGBM,volume_error,0.2474
-15017,15,LightGBM,volume_error,0.2996
-15018,15,LightGBM,volume_error,2.4806
-15020,15,LightGBM,volume_error,0.3031
-15021,15,LightGBM,volume_error,0.1640
-15022,15,LightGBM,volume_error,0.0772
-15030,15,LightGBM,volume_error,0.2584
-15031,15,LightGBM,volume_error,2.2118
-16001,16,LightGBM,volume_error,0.2165
-16004,16,LightGBM,volume_error,0.7653
-16007,16,LightGBM,volume_error,0.4843
-16012,16,LightGBM,volume_error,0.4023
-16014,16,LightGBM,volume_error,0.2860
-17001,17,LightGBM,volume_error,1.5454
-17003,17,LightGBM,volume_error,0.7839
-17005,17,LightGBM,volume_error,3.6981
-17006,17,LightGBM,volume_error,0.3874
-17007,17,LightGBM,volume_error,39.7944
-17009,17,LightGBM,volume_error,1.1174
-17011,17,LightGBM,volume_error,0.2212
-17012,17,LightGBM,volume_error,0.6251
-17015,17,LightGBM,volume_error,19.3377
-17019,17,LightGBM,volume_error,0.5378
-17022,17,LightGBM,volume_error,4.1655
-17024,17,LightGBM,volume_error,2.5401
+4003,4,LightGBM,volume_error,0.6452
+4004,4,LightGBM,volume_error,0.0262
+4005,4,LightGBM,volume_error,0.5164
+4006,4,LightGBM,volume_error,0.3139
+4007,4,LightGBM,volume_error,0.4626
+4012,4,LightGBM,volume_error,0.3072
+4013,4,LightGBM,volume_error,0.0334
+4015,4,LightGBM,volume_error,0.8122
+4016,4,LightGBM,volume_error,0.3438
+4017,4,LightGBM,volume_error,0.6189
+4021,4,LightGBM,volume_error,0.4111
+4022,4,LightGBM,volume_error,0.2169
+4023,4,LightGBM,volume_error,0.9545
+4025,4,LightGBM,volume_error,0.8298
+4026,4,LightGBM,volume_error,0.6529
+4028,4,LightGBM,volume_error,0.4090
+4030,4,LightGBM,volume_error,0.0039
+4031,4,LightGBM,volume_error,0.1094
+4032,4,LightGBM,volume_error,0.0611
+4038,4,LightGBM,volume_error,1.2466
+4041,4,LightGBM,volume_error,0.9962
+4044,4,LightGBM,volume_error,0.7226
+4049,4,LightGBM,volume_error,0.1105
+4050,4,LightGBM,volume_error,0.1527
+4054,4,LightGBM,volume_error,1.2098
+4055,4,LightGBM,volume_error,0.2229
+4057,4,LightGBM,volume_error,0.1261
+4060,4,LightGBM,volume_error,0.5231
+4061,4,LightGBM,volume_error,0.7334
+4062,4,LightGBM,volume_error,0.0216
+4064,4,LightGBM,volume_error,0.1512
+5001,5,LightGBM,volume_error,0.4363
+5002,5,LightGBM,volume_error,0.2855
+5004,5,LightGBM,volume_error,1.0163
+5005,5,LightGBM,volume_error,10.6864
+5007,5,LightGBM,volume_error,0.6717
+5008,5,LightGBM,volume_error,0.0580
+5010,5,LightGBM,volume_error,0.1912
+5012,5,LightGBM,volume_error,0.0538
+5014,5,LightGBM,volume_error,5.7941
+5015,5,LightGBM,volume_error,0.5080
+5017,5,LightGBM,volume_error,0.3287
+5018,5,LightGBM,volume_error,3.3811
+5021,5,LightGBM,volume_error,0.1665
+5022,5,LightGBM,volume_error,1.2462
+5023,5,LightGBM,volume_error,21.5903
+5024,5,LightGBM,volume_error,0.2716
+5025,5,LightGBM,volume_error,33.7926
+5027,5,LightGBM,volume_error,0.2149
+5028,5,LightGBM,volume_error,0.0024
+5029,5,LightGBM,volume_error,0.0160
+6001,6,LightGBM,volume_error,0.1056
+6006,6,LightGBM,volume_error,0.1840
+6007,6,LightGBM,volume_error,0.2550
+6008,6,LightGBM,volume_error,0.1097
+7001,7,LightGBM,volume_error,0.0287
+7002,7,LightGBM,volume_error,0.3334
+7005,7,LightGBM,volume_error,0.0973
+7007,7,LightGBM,volume_error,0.1627
+7008,7,LightGBM,volume_error,0.6054
+7009,7,LightGBM,volume_error,0.3741
+7015,7,LightGBM,volume_error,0.0003
+8001,8,LightGBM,volume_error,1.6309
+8003,8,LightGBM,volume_error,1.0916
+8005,8,LightGBM,volume_error,0.1376
+8006,8,LightGBM,volume_error,0.1211
+8009,8,LightGBM,volume_error,0.8453
+8011,8,LightGBM,volume_error,0.1283
+8013,8,LightGBM,volume_error,0.0921
+8016,8,LightGBM,volume_error,0.2626
+8020,8,LightGBM,volume_error,0.3549
+8021,8,LightGBM,volume_error,0.2119
+8023,8,LightGBM,volume_error,1.0047
+8028,8,LightGBM,volume_error,0.0961
+8029,8,LightGBM,volume_error,0.2964
+8030,8,LightGBM,volume_error,0.2063
+8031,8,LightGBM,volume_error,0.0552
+8034,8,LightGBM,volume_error,0.2189
+8036,8,LightGBM,volume_error,0.1300
+8038,8,LightGBM,volume_error,0.1004
+9001,9,LightGBM,volume_error,0.7513
+9002,9,LightGBM,volume_error,0.2294
+9005,9,LightGBM,volume_error,8.9435
+9008,9,LightGBM,volume_error,0.0403
+9011,9,LightGBM,volume_error,60.3203
+9012,9,LightGBM,volume_error,12.2606
+10004,10,LightGBM,volume_error,0.3332
+10005,10,LightGBM,volume_error,0.2562
+10008,10,LightGBM,volume_error,0.2826
+10010,10,LightGBM,volume_error,0.4259
+10011,10,LightGBM,volume_error,0.4057
+10013,10,LightGBM,volume_error,0.6021
+10014,10,LightGBM,volume_error,0.2853
+11001,11,LightGBM,volume_error,1.5675
+11006,11,LightGBM,volume_error,0.3774
+11007,11,LightGBM,volume_error,1.3486
+11010,11,LightGBM,volume_error,0.0879
+12004,12,LightGBM,volume_error,0.2416
+12006,12,LightGBM,volume_error,0.2044
+12009,12,LightGBM,volume_error,0.2603
+12012,12,LightGBM,volume_error,0.3162
+12015,12,LightGBM,volume_error,0.1990
+12016,12,LightGBM,volume_error,0.2197
+12018,12,LightGBM,volume_error,0.5550
+12020,12,LightGBM,volume_error,0.7215
+12025,12,LightGBM,volume_error,0.1174
+12026,12,LightGBM,volume_error,0.1455
+12029,12,LightGBM,volume_error,0.3469
+12035,12,LightGBM,volume_error,0.2825
+12036,12,LightGBM,volume_error,0.0456
+12038,12,LightGBM,volume_error,0.2845
+12043,12,LightGBM,volume_error,0.1784
+12046,12,LightGBM,volume_error,0.3477
+13004,13,LightGBM,volume_error,0.4594
+13008,13,LightGBM,volume_error,0.1091
+13010,13,LightGBM,volume_error,0.0871
+13016,13,LightGBM,volume_error,0.0647
+13025,13,LightGBM,volume_error,0.1192
+14003,14,LightGBM,volume_error,0.3590
+14004,14,LightGBM,volume_error,0.1271
+14008,14,LightGBM,volume_error,0.1126
+14009,14,LightGBM,volume_error,0.2398
+14011,14,LightGBM,volume_error,0.1166
+14012,14,LightGBM,volume_error,0.0821
+14014,14,LightGBM,volume_error,0.0569
+14015,14,LightGBM,volume_error,0.4420
+15001,15,LightGBM,volume_error,0.0300
+15003,15,LightGBM,volume_error,0.4569
+15005,15,LightGBM,volume_error,0.1830
+15006,15,LightGBM,volume_error,0.0391
+15007,15,LightGBM,volume_error,0.2964
+15009,15,LightGBM,volume_error,0.0407
+15010,15,LightGBM,volume_error,0.0020
+15012,15,LightGBM,volume_error,0.0551
+15013,15,LightGBM,volume_error,0.1253
+15014,15,LightGBM,volume_error,0.1473
+15016,15,LightGBM,volume_error,0.2554
+15017,15,LightGBM,volume_error,0.3186
+15018,15,LightGBM,volume_error,2.2003
+15020,15,LightGBM,volume_error,0.3716
+15021,15,LightGBM,volume_error,0.1876
+15022,15,LightGBM,volume_error,0.0019
+15030,15,LightGBM,volume_error,0.2515
+15031,15,LightGBM,volume_error,2.2770
+16001,16,LightGBM,volume_error,0.2130
+16004,16,LightGBM,volume_error,0.8058
+16007,16,LightGBM,volume_error,0.5791
+16012,16,LightGBM,volume_error,0.4793
+16014,16,LightGBM,volume_error,0.2383
+17001,17,LightGBM,volume_error,1.1833
+17003,17,LightGBM,volume_error,0.4940
+17005,17,LightGBM,volume_error,3.4679
+17006,17,LightGBM,volume_error,0.4502
+17007,17,LightGBM,volume_error,36.3050
+17009,17,LightGBM,volume_error,1.1721
+17011,17,LightGBM,volume_error,0.3474
+17012,17,LightGBM,volume_error,0.5114
+17015,17,LightGBM,volume_error,19.0825
+17019,17,LightGBM,volume_error,0.5759
+17022,17,LightGBM,volume_error,4.0707
+17024,17,LightGBM,volume_error,2.4939
 3002,3,LSTM,kge,0.6555
 3005,3,LSTM,kge,0.6607
 3008,3,LSTM,kge,0.8400
@@ -4304,167 +4304,167 @@ catchment,system,model,score,value
 3105,3,"Average of LSTM, LightGBM and GR4J",kge,0.4783
 3109,3,"Average of LSTM, LightGBM and GR4J",kge,-0.2194
 3110,3,"Average of LSTM, LightGBM and GR4J",kge,-0.2387
-4003,4,"Average of LSTM, LightGBM and GR4J",kge,0.1197
-4004,4,"Average of LSTM, LightGBM and GR4J",kge,0.4623
-4005,4,"Average of LSTM, LightGBM and GR4J",kge,0.4142
-4006,4,"Average of LSTM, LightGBM and GR4J",kge,0.5342
-4007,4,"Average of LSTM, LightGBM and GR4J",kge,0.2825
-4012,4,"Average of LSTM, LightGBM and GR4J",kge,0.5824
-4013,4,"Average of LSTM, LightGBM and GR4J",kge,0.4642
-4015,4,"Average of LSTM, LightGBM and GR4J",kge,0.0164
-4016,4,"Average of LSTM, LightGBM and GR4J",kge,0.6485
-4017,4,"Average of LSTM, LightGBM and GR4J",kge,0.0244
-4021,4,"Average of LSTM, LightGBM and GR4J",kge,0.3721
-4022,4,"Average of LSTM, LightGBM and GR4J",kge,0.7498
-4023,4,"Average of LSTM, LightGBM and GR4J",kge,-0.5394
-4025,4,"Average of LSTM, LightGBM and GR4J",kge,-0.2561
-4026,4,"Average of LSTM, LightGBM and GR4J",kge,0.1308
-4028,4,"Average of LSTM, LightGBM and GR4J",kge,0.4563
-4030,4,"Average of LSTM, LightGBM and GR4J",kge,0.6667
-4031,4,"Average of LSTM, LightGBM and GR4J",kge,0.5551
-4032,4,"Average of LSTM, LightGBM and GR4J",kge,0.3319
-4038,4,"Average of LSTM, LightGBM and GR4J",kge,0.2424
-4041,4,"Average of LSTM, LightGBM and GR4J",kge,-1.0693
-4044,4,"Average of LSTM, LightGBM and GR4J",kge,0.3894
-4049,4,"Average of LSTM, LightGBM and GR4J",kge,0.3733
-4050,4,"Average of LSTM, LightGBM and GR4J",kge,0.7922
-4054,4,"Average of LSTM, LightGBM and GR4J",kge,0.3331
-4055,4,"Average of LSTM, LightGBM and GR4J",kge,0.3125
-4057,4,"Average of LSTM, LightGBM and GR4J",kge,0.3635
-4060,4,"Average of LSTM, LightGBM and GR4J",kge,0.4365
-4061,4,"Average of LSTM, LightGBM and GR4J",kge,0.5424
-4062,4,"Average of LSTM, LightGBM and GR4J",kge,0.2878
-4064,4,"Average of LSTM, LightGBM and GR4J",kge,0.6664
-5001,5,"Average of LSTM, LightGBM and GR4J",kge,0.5030
-5002,5,"Average of LSTM, LightGBM and GR4J",kge,0.3712
-5004,5,"Average of LSTM, LightGBM and GR4J",kge,-0.8484
-5005,5,"Average of LSTM, LightGBM and GR4J",kge,-6.9996
-5007,5,"Average of LSTM, LightGBM and GR4J",kge,0.2427
-5008,5,"Average of LSTM, LightGBM and GR4J",kge,0.2956
-5010,5,"Average of LSTM, LightGBM and GR4J",kge,0.4204
-5012,5,"Average of LSTM, LightGBM and GR4J",kge,0.3013
-5014,5,"Average of LSTM, LightGBM and GR4J",kge,-4.4881
-5015,5,"Average of LSTM, LightGBM and GR4J",kge,-0.0087
-5017,5,"Average of LSTM, LightGBM and GR4J",kge,0.2604
-5018,5,"Average of LSTM, LightGBM and GR4J",kge,-1.9015
-5021,5,"Average of LSTM, LightGBM and GR4J",kge,0.0266
-5022,5,"Average of LSTM, LightGBM and GR4J",kge,-1.1630
-5023,5,"Average of LSTM, LightGBM and GR4J",kge,-14.8127
-5024,5,"Average of LSTM, LightGBM and GR4J",kge,0.4216
-5025,5,"Average of LSTM, LightGBM and GR4J",kge,-25.6022
-5027,5,"Average of LSTM, LightGBM and GR4J",kge,0.4168
-5028,5,"Average of LSTM, LightGBM and GR4J",kge,0.3098
-5029,5,"Average of LSTM, LightGBM and GR4J",kge,0.2338
-6001,6,"Average of LSTM, LightGBM and GR4J",kge,0.7590
-6006,6,"Average of LSTM, LightGBM and GR4J",kge,0.5958
-6007,6,"Average of LSTM, LightGBM and GR4J",kge,0.5949
-6008,6,"Average of LSTM, LightGBM and GR4J",kge,0.6195
-7001,7,"Average of LSTM, LightGBM and GR4J",kge,0.5230
-7002,7,"Average of LSTM, LightGBM and GR4J",kge,0.7339
-7005,7,"Average of LSTM, LightGBM and GR4J",kge,0.8273
-7007,7,"Average of LSTM, LightGBM and GR4J",kge,0.7932
-7008,7,"Average of LSTM, LightGBM and GR4J",kge,0.4022
-7009,7,"Average of LSTM, LightGBM and GR4J",kge,0.5647
-7015,7,"Average of LSTM, LightGBM and GR4J",kge,0.7981
-8001,8,"Average of LSTM, LightGBM and GR4J",kge,-0.7610
-8003,8,"Average of LSTM, LightGBM and GR4J",kge,0.0115
-8005,8,"Average of LSTM, LightGBM and GR4J",kge,0.4387
-8006,8,"Average of LSTM, LightGBM and GR4J",kge,0.8153
-8009,8,"Average of LSTM, LightGBM and GR4J",kge,0.1545
-8011,8,"Average of LSTM, LightGBM and GR4J",kge,0.7263
-8013,8,"Average of LSTM, LightGBM and GR4J",kge,0.6718
-8016,8,"Average of LSTM, LightGBM and GR4J",kge,0.5840
-8020,8,"Average of LSTM, LightGBM and GR4J",kge,0.5989
-8021,8,"Average of LSTM, LightGBM and GR4J",kge,0.7537
-8023,8,"Average of LSTM, LightGBM and GR4J",kge,-0.3386
-8028,8,"Average of LSTM, LightGBM and GR4J",kge,0.5006
-8029,8,"Average of LSTM, LightGBM and GR4J",kge,0.6472
-8030,8,"Average of LSTM, LightGBM and GR4J",kge,0.6886
-8031,8,"Average of LSTM, LightGBM and GR4J",kge,0.5398
-8034,8,"Average of LSTM, LightGBM and GR4J",kge,0.7586
-8036,8,"Average of LSTM, LightGBM and GR4J",kge,0.6952
-8038,8,"Average of LSTM, LightGBM and GR4J",kge,0.8533
-9001,9,"Average of LSTM, LightGBM and GR4J",kge,-0.1841
-9002,9,"Average of LSTM, LightGBM and GR4J",kge,0.1153
-9005,9,"Average of LSTM, LightGBM and GR4J",kge,-5.8918
-9008,9,"Average of LSTM, LightGBM and GR4J",kge,0.3228
-9011,9,"Average of LSTM, LightGBM and GR4J",kge,-47.8672
-9012,9,"Average of LSTM, LightGBM and GR4J",kge,-7.8828
-10004,10,"Average of LSTM, LightGBM and GR4J",kge,0.2527
-10005,10,"Average of LSTM, LightGBM and GR4J",kge,0.2492
-10008,10,"Average of LSTM, LightGBM and GR4J",kge,0.7185
-10010,10,"Average of LSTM, LightGBM and GR4J",kge,0.1123
-10011,10,"Average of LSTM, LightGBM and GR4J",kge,0.5447
-10013,10,"Average of LSTM, LightGBM and GR4J",kge,0.4711
-10014,10,"Average of LSTM, LightGBM and GR4J",kge,0.3732
-11001,11,"Average of LSTM, LightGBM and GR4J",kge,-0.3272
-11006,11,"Average of LSTM, LightGBM and GR4J",kge,0.6096
-11007,11,"Average of LSTM, LightGBM and GR4J",kge,-0.1807
-11010,11,"Average of LSTM, LightGBM and GR4J",kge,0.5486
-12004,12,"Average of LSTM, LightGBM and GR4J",kge,0.5698
-12006,12,"Average of LSTM, LightGBM and GR4J",kge,0.5399
-12009,12,"Average of LSTM, LightGBM and GR4J",kge,0.2567
-12012,12,"Average of LSTM, LightGBM and GR4J",kge,0.1136
-12015,12,"Average of LSTM, LightGBM and GR4J",kge,0.4818
-12016,12,"Average of LSTM, LightGBM and GR4J",kge,0.3669
-12018,12,"Average of LSTM, LightGBM and GR4J",kge,0.1175
-12020,12,"Average of LSTM, LightGBM and GR4J",kge,0.3851
-12025,12,"Average of LSTM, LightGBM and GR4J",kge,0.6709
-12026,12,"Average of LSTM, LightGBM and GR4J",kge,0.6447
-12029,12,"Average of LSTM, LightGBM and GR4J",kge,0.3322
-12035,12,"Average of LSTM, LightGBM and GR4J",kge,0.5347
-12036,12,"Average of LSTM, LightGBM and GR4J",kge,0.5297
-12038,12,"Average of LSTM, LightGBM and GR4J",kge,0.3194
-12043,12,"Average of LSTM, LightGBM and GR4J",kge,0.5918
-12046,12,"Average of LSTM, LightGBM and GR4J",kge,0.4411
-13004,13,"Average of LSTM, LightGBM and GR4J",kge,0.1120
-13008,13,"Average of LSTM, LightGBM and GR4J",kge,0.3923
-13010,13,"Average of LSTM, LightGBM and GR4J",kge,0.5409
-13016,13,"Average of LSTM, LightGBM and GR4J",kge,0.4506
-13025,13,"Average of LSTM, LightGBM and GR4J",kge,0.6482
-14003,14,"Average of LSTM, LightGBM and GR4J",kge,0.7243
-14004,14,"Average of LSTM, LightGBM and GR4J",kge,0.5401
-14008,14,"Average of LSTM, LightGBM and GR4J",kge,0.4080
-14009,14,"Average of LSTM, LightGBM and GR4J",kge,0.3588
-14011,14,"Average of LSTM, LightGBM and GR4J",kge,0.5628
-14012,14,"Average of LSTM, LightGBM and GR4J",kge,0.6156
-14014,14,"Average of LSTM, LightGBM and GR4J",kge,0.5506
-14015,14,"Average of LSTM, LightGBM and GR4J",kge,0.4587
-15001,15,"Average of LSTM, LightGBM and GR4J",kge,0.7491
-15003,15,"Average of LSTM, LightGBM and GR4J",kge,-0.0063
-15005,15,"Average of LSTM, LightGBM and GR4J",kge,0.7954
-15006,15,"Average of LSTM, LightGBM and GR4J",kge,0.7100
-15007,15,"Average of LSTM, LightGBM and GR4J",kge,0.4084
-15009,15,"Average of LSTM, LightGBM and GR4J",kge,0.8848
-15010,15,"Average of LSTM, LightGBM and GR4J",kge,0.7093
-15012,15,"Average of LSTM, LightGBM and GR4J",kge,0.7172
-15013,15,"Average of LSTM, LightGBM and GR4J",kge,0.6507
-15014,15,"Average of LSTM, LightGBM and GR4J",kge,0.6365
-15016,15,"Average of LSTM, LightGBM and GR4J",kge,0.6756
-15017,15,"Average of LSTM, LightGBM and GR4J",kge,0.2854
-15018,15,"Average of LSTM, LightGBM and GR4J",kge,-1.2902
-15020,15,"Average of LSTM, LightGBM and GR4J",kge,0.3764
-15021,15,"Average of LSTM, LightGBM and GR4J",kge,0.4663
-15022,15,"Average of LSTM, LightGBM and GR4J",kge,0.7223
-15030,15,"Average of LSTM, LightGBM and GR4J",kge,0.5624
-15031,15,"Average of LSTM, LightGBM and GR4J",kge,-1.0275
-16001,16,"Average of LSTM, LightGBM and GR4J",kge,0.4175
-16004,16,"Average of LSTM, LightGBM and GR4J",kge,0.4778
-16007,16,"Average of LSTM, LightGBM and GR4J",kge,0.6203
-16012,16,"Average of LSTM, LightGBM and GR4J",kge,0.7512
-16014,16,"Average of LSTM, LightGBM and GR4J",kge,0.7415
-17001,17,"Average of LSTM, LightGBM and GR4J",kge,-0.2831
-17003,17,"Average of LSTM, LightGBM and GR4J",kge,-0.0444
-17005,17,"Average of LSTM, LightGBM and GR4J",kge,-4.2690
-17006,17,"Average of LSTM, LightGBM and GR4J",kge,-0.0894
-17007,17,"Average of LSTM, LightGBM and GR4J",kge,-48.1558
-17009,17,"Average of LSTM, LightGBM and GR4J",kge,-0.6248
-17011,17,"Average of LSTM, LightGBM and GR4J",kge,0.5359
-17012,17,"Average of LSTM, LightGBM and GR4J",kge,0.1576
-17015,17,"Average of LSTM, LightGBM and GR4J",kge,-17.4849
-17019,17,"Average of LSTM, LightGBM and GR4J",kge,0.0489
-17022,17,"Average of LSTM, LightGBM and GR4J",kge,-2.4486
-17024,17,"Average of LSTM, LightGBM and GR4J",kge,-2.3156
+4003,4,"Average of LSTM, LightGBM and GR4J",kge,0.0976
+4004,4,"Average of LSTM, LightGBM and GR4J",kge,0.4632
+4005,4,"Average of LSTM, LightGBM and GR4J",kge,0.4074
+4006,4,"Average of LSTM, LightGBM and GR4J",kge,0.4925
+4007,4,"Average of LSTM, LightGBM and GR4J",kge,0.3041
+4012,4,"Average of LSTM, LightGBM and GR4J",kge,0.5825
+4013,4,"Average of LSTM, LightGBM and GR4J",kge,0.4656
+4015,4,"Average of LSTM, LightGBM and GR4J",kge,-0.0070
+4016,4,"Average of LSTM, LightGBM and GR4J",kge,0.6601
+4017,4,"Average of LSTM, LightGBM and GR4J",kge,0.0186
+4021,4,"Average of LSTM, LightGBM and GR4J",kge,0.3656
+4022,4,"Average of LSTM, LightGBM and GR4J",kge,0.7410
+4023,4,"Average of LSTM, LightGBM and GR4J",kge,-0.5838
+4025,4,"Average of LSTM, LightGBM and GR4J",kge,-0.2573
+4026,4,"Average of LSTM, LightGBM and GR4J",kge,0.1152
+4028,4,"Average of LSTM, LightGBM and GR4J",kge,0.4740
+4030,4,"Average of LSTM, LightGBM and GR4J",kge,0.6836
+4031,4,"Average of LSTM, LightGBM and GR4J",kge,0.5607
+4032,4,"Average of LSTM, LightGBM and GR4J",kge,0.3404
+4038,4,"Average of LSTM, LightGBM and GR4J",kge,0.2041
+4041,4,"Average of LSTM, LightGBM and GR4J",kge,-1.0033
+4044,4,"Average of LSTM, LightGBM and GR4J",kge,0.3539
+4049,4,"Average of LSTM, LightGBM and GR4J",kge,0.3528
+4050,4,"Average of LSTM, LightGBM and GR4J",kge,0.7792
+4054,4,"Average of LSTM, LightGBM and GR4J",kge,0.3385
+4055,4,"Average of LSTM, LightGBM and GR4J",kge,0.3122
+4057,4,"Average of LSTM, LightGBM and GR4J",kge,0.3416
+4060,4,"Average of LSTM, LightGBM and GR4J",kge,0.4505
+4061,4,"Average of LSTM, LightGBM and GR4J",kge,0.5317
+4062,4,"Average of LSTM, LightGBM and GR4J",kge,0.3095
+4064,4,"Average of LSTM, LightGBM and GR4J",kge,0.6869
+5001,5,"Average of LSTM, LightGBM and GR4J",kge,0.5127
+5002,5,"Average of LSTM, LightGBM and GR4J",kge,0.3902
+5004,5,"Average of LSTM, LightGBM and GR4J",kge,-0.6965
+5005,5,"Average of LSTM, LightGBM and GR4J",kge,-6.6114
+5007,5,"Average of LSTM, LightGBM and GR4J",kge,0.2610
+5008,5,"Average of LSTM, LightGBM and GR4J",kge,0.2908
+5010,5,"Average of LSTM, LightGBM and GR4J",kge,0.4007
+5012,5,"Average of LSTM, LightGBM and GR4J",kge,0.3079
+5014,5,"Average of LSTM, LightGBM and GR4J",kge,-4.5945
+5015,5,"Average of LSTM, LightGBM and GR4J",kge,-0.0222
+5017,5,"Average of LSTM, LightGBM and GR4J",kge,0.2642
+5018,5,"Average of LSTM, LightGBM and GR4J",kge,-1.8380
+5021,5,"Average of LSTM, LightGBM and GR4J",kge,0.0400
+5022,5,"Average of LSTM, LightGBM and GR4J",kge,-1.1091
+5023,5,"Average of LSTM, LightGBM and GR4J",kge,-14.6323
+5024,5,"Average of LSTM, LightGBM and GR4J",kge,0.4369
+5025,5,"Average of LSTM, LightGBM and GR4J",kge,-26.0408
+5027,5,"Average of LSTM, LightGBM and GR4J",kge,0.4366
+5028,5,"Average of LSTM, LightGBM and GR4J",kge,0.2750
+5029,5,"Average of LSTM, LightGBM and GR4J",kge,0.2217
+6001,6,"Average of LSTM, LightGBM and GR4J",kge,0.7630
+6006,6,"Average of LSTM, LightGBM and GR4J",kge,0.5852
+6007,6,"Average of LSTM, LightGBM and GR4J",kge,0.6013
+6008,6,"Average of LSTM, LightGBM and GR4J",kge,0.6005
+7001,7,"Average of LSTM, LightGBM and GR4J",kge,0.5413
+7002,7,"Average of LSTM, LightGBM and GR4J",kge,0.7340
+7005,7,"Average of LSTM, LightGBM and GR4J",kge,0.8442
+7007,7,"Average of LSTM, LightGBM and GR4J",kge,0.8017
+7008,7,"Average of LSTM, LightGBM and GR4J",kge,0.3867
+7009,7,"Average of LSTM, LightGBM and GR4J",kge,0.5886
+7015,7,"Average of LSTM, LightGBM and GR4J",kge,0.8110
+8001,8,"Average of LSTM, LightGBM and GR4J",kge,-0.8266
+8003,8,"Average of LSTM, LightGBM and GR4J",kge,0.0036
+8005,8,"Average of LSTM, LightGBM and GR4J",kge,0.4365
+8006,8,"Average of LSTM, LightGBM and GR4J",kge,0.8133
+8009,8,"Average of LSTM, LightGBM and GR4J",kge,0.1748
+8011,8,"Average of LSTM, LightGBM and GR4J",kge,0.7391
+8013,8,"Average of LSTM, LightGBM and GR4J",kge,0.6477
+8016,8,"Average of LSTM, LightGBM and GR4J",kge,0.5861
+8020,8,"Average of LSTM, LightGBM and GR4J",kge,0.5801
+8021,8,"Average of LSTM, LightGBM and GR4J",kge,0.7509
+8023,8,"Average of LSTM, LightGBM and GR4J",kge,-0.2866
+8028,8,"Average of LSTM, LightGBM and GR4J",kge,0.5144
+8029,8,"Average of LSTM, LightGBM and GR4J",kge,0.6432
+8030,8,"Average of LSTM, LightGBM and GR4J",kge,0.6816
+8031,8,"Average of LSTM, LightGBM and GR4J",kge,0.5421
+8034,8,"Average of LSTM, LightGBM and GR4J",kge,0.7566
+8036,8,"Average of LSTM, LightGBM and GR4J",kge,0.6777
+8038,8,"Average of LSTM, LightGBM and GR4J",kge,0.8490
+9001,9,"Average of LSTM, LightGBM and GR4J",kge,-0.1747
+9002,9,"Average of LSTM, LightGBM and GR4J",kge,0.1530
+9005,9,"Average of LSTM, LightGBM and GR4J",kge,-6.1055
+9008,9,"Average of LSTM, LightGBM and GR4J",kge,0.3464
+9011,9,"Average of LSTM, LightGBM and GR4J",kge,-45.3333
+9012,9,"Average of LSTM, LightGBM and GR4J",kge,-7.5968
+10004,10,"Average of LSTM, LightGBM and GR4J",kge,0.2629
+10005,10,"Average of LSTM, LightGBM and GR4J",kge,0.2730
+10008,10,"Average of LSTM, LightGBM and GR4J",kge,0.7157
+10010,10,"Average of LSTM, LightGBM and GR4J",kge,0.1251
+10011,10,"Average of LSTM, LightGBM and GR4J",kge,0.5399
+10013,10,"Average of LSTM, LightGBM and GR4J",kge,0.5099
+10014,10,"Average of LSTM, LightGBM and GR4J",kge,0.4218
+11001,11,"Average of LSTM, LightGBM and GR4J",kge,-0.3170
+11006,11,"Average of LSTM, LightGBM and GR4J",kge,0.6041
+11007,11,"Average of LSTM, LightGBM and GR4J",kge,-0.1797
+11010,11,"Average of LSTM, LightGBM and GR4J",kge,0.5481
+12004,12,"Average of LSTM, LightGBM and GR4J",kge,0.5711
+12006,12,"Average of LSTM, LightGBM and GR4J",kge,0.5459
+12009,12,"Average of LSTM, LightGBM and GR4J",kge,0.2608
+12012,12,"Average of LSTM, LightGBM and GR4J",kge,0.1325
+12015,12,"Average of LSTM, LightGBM and GR4J",kge,0.4931
+12016,12,"Average of LSTM, LightGBM and GR4J",kge,0.3682
+12018,12,"Average of LSTM, LightGBM and GR4J",kge,0.1157
+12020,12,"Average of LSTM, LightGBM and GR4J",kge,0.3726
+12025,12,"Average of LSTM, LightGBM and GR4J",kge,0.6444
+12026,12,"Average of LSTM, LightGBM and GR4J",kge,0.6423
+12029,12,"Average of LSTM, LightGBM and GR4J",kge,0.3204
+12035,12,"Average of LSTM, LightGBM and GR4J",kge,0.5135
+12036,12,"Average of LSTM, LightGBM and GR4J",kge,0.5334
+12038,12,"Average of LSTM, LightGBM and GR4J",kge,0.3193
+12043,12,"Average of LSTM, LightGBM and GR4J",kge,0.5807
+12046,12,"Average of LSTM, LightGBM and GR4J",kge,0.4283
+13004,13,"Average of LSTM, LightGBM and GR4J",kge,0.1030
+13008,13,"Average of LSTM, LightGBM and GR4J",kge,0.3854
+13010,13,"Average of LSTM, LightGBM and GR4J",kge,0.5317
+13016,13,"Average of LSTM, LightGBM and GR4J",kge,0.4379
+13025,13,"Average of LSTM, LightGBM and GR4J",kge,0.6391
+14003,14,"Average of LSTM, LightGBM and GR4J",kge,0.7089
+14004,14,"Average of LSTM, LightGBM and GR4J",kge,0.5427
+14008,14,"Average of LSTM, LightGBM and GR4J",kge,0.4253
+14009,14,"Average of LSTM, LightGBM and GR4J",kge,0.3513
+14011,14,"Average of LSTM, LightGBM and GR4J",kge,0.5462
+14012,14,"Average of LSTM, LightGBM and GR4J",kge,0.6115
+14014,14,"Average of LSTM, LightGBM and GR4J",kge,0.5423
+14015,14,"Average of LSTM, LightGBM and GR4J",kge,0.4549
+15001,15,"Average of LSTM, LightGBM and GR4J",kge,0.7087
+15003,15,"Average of LSTM, LightGBM and GR4J",kge,-0.0117
+15005,15,"Average of LSTM, LightGBM and GR4J",kge,0.7692
+15006,15,"Average of LSTM, LightGBM and GR4J",kge,0.6877
+15007,15,"Average of LSTM, LightGBM and GR4J",kge,0.4185
+15009,15,"Average of LSTM, LightGBM and GR4J",kge,0.8218
+15010,15,"Average of LSTM, LightGBM and GR4J",kge,0.7249
+15012,15,"Average of LSTM, LightGBM and GR4J",kge,0.6997
+15013,15,"Average of LSTM, LightGBM and GR4J",kge,0.6380
+15014,15,"Average of LSTM, LightGBM and GR4J",kge,0.6201
+15016,15,"Average of LSTM, LightGBM and GR4J",kge,0.6652
+15017,15,"Average of LSTM, LightGBM and GR4J",kge,0.2722
+15018,15,"Average of LSTM, LightGBM and GR4J",kge,-1.2002
+15020,15,"Average of LSTM, LightGBM and GR4J",kge,0.3628
+15021,15,"Average of LSTM, LightGBM and GR4J",kge,0.4477
+15022,15,"Average of LSTM, LightGBM and GR4J",kge,0.7105
+15030,15,"Average of LSTM, LightGBM and GR4J",kge,0.5635
+15031,15,"Average of LSTM, LightGBM and GR4J",kge,-1.0563
+16001,16,"Average of LSTM, LightGBM and GR4J",kge,0.4119
+16004,16,"Average of LSTM, LightGBM and GR4J",kge,0.4717
+16007,16,"Average of LSTM, LightGBM and GR4J",kge,0.6009
+16012,16,"Average of LSTM, LightGBM and GR4J",kge,0.7225
+16014,16,"Average of LSTM, LightGBM and GR4J",kge,0.7588
+17001,17,"Average of LSTM, LightGBM and GR4J",kge,-0.1778
+17003,17,"Average of LSTM, LightGBM and GR4J",kge,-0.0089
+17005,17,"Average of LSTM, LightGBM and GR4J",kge,-4.1602
+17006,17,"Average of LSTM, LightGBM and GR4J",kge,-0.1079
+17007,17,"Average of LSTM, LightGBM and GR4J",kge,-46.9072
+17009,17,"Average of LSTM, LightGBM and GR4J",kge,-0.6148
+17011,17,"Average of LSTM, LightGBM and GR4J",kge,0.5286
+17012,17,"Average of LSTM, LightGBM and GR4J",kge,0.2069
+17015,17,"Average of LSTM, LightGBM and GR4J",kge,-17.3726
+17019,17,"Average of LSTM, LightGBM and GR4J",kge,0.0413
+17022,17,"Average of LSTM, LightGBM and GR4J",kge,-2.3629
+17024,17,"Average of LSTM, LightGBM and GR4J",kge,-2.2878
 3002,3,"Average of LSTM, LightGBM and GR4J",nse,0.5924
 3005,3,"Average of LSTM, LightGBM and GR4J",nse,0.7975
 3008,3,"Average of LSTM, LightGBM and GR4J",nse,0.8535
@@ -4507,167 +4507,167 @@ catchment,system,model,score,value
 3105,3,"Average of LSTM, LightGBM and GR4J",nse,0.5154
 3109,3,"Average of LSTM, LightGBM and GR4J",nse,0.2443
 3110,3,"Average of LSTM, LightGBM and GR4J",nse,0.1745
-4003,4,"Average of LSTM, LightGBM and GR4J",nse,0.3845
-4004,4,"Average of LSTM, LightGBM and GR4J",nse,0.5156
-4005,4,"Average of LSTM, LightGBM and GR4J",nse,0.2208
-4006,4,"Average of LSTM, LightGBM and GR4J",nse,0.6941
-4007,4,"Average of LSTM, LightGBM and GR4J",nse,0.3688
-4012,4,"Average of LSTM, LightGBM and GR4J",nse,0.3981
-4013,4,"Average of LSTM, LightGBM and GR4J",nse,0.1826
-4015,4,"Average of LSTM, LightGBM and GR4J",nse,-0.6995
-4016,4,"Average of LSTM, LightGBM and GR4J",nse,0.6192
-4017,4,"Average of LSTM, LightGBM and GR4J",nse,0.2930
-4021,4,"Average of LSTM, LightGBM and GR4J",nse,0.5531
-4022,4,"Average of LSTM, LightGBM and GR4J",nse,0.7439
-4023,4,"Average of LSTM, LightGBM and GR4J",nse,0.1530
-4025,4,"Average of LSTM, LightGBM and GR4J",nse,-1.4124
-4026,4,"Average of LSTM, LightGBM and GR4J",nse,0.4257
-4028,4,"Average of LSTM, LightGBM and GR4J",nse,0.5234
-4030,4,"Average of LSTM, LightGBM and GR4J",nse,0.7112
-4031,4,"Average of LSTM, LightGBM and GR4J",nse,0.5318
-4032,4,"Average of LSTM, LightGBM and GR4J",nse,0.0777
-4038,4,"Average of LSTM, LightGBM and GR4J",nse,0.2798
-4041,4,"Average of LSTM, LightGBM and GR4J",nse,-5.5812
-4044,4,"Average of LSTM, LightGBM and GR4J",nse,0.1348
-4049,4,"Average of LSTM, LightGBM and GR4J",nse,0.3983
-4050,4,"Average of LSTM, LightGBM and GR4J",nse,0.7704
-4054,4,"Average of LSTM, LightGBM and GR4J",nse,0.4193
-4055,4,"Average of LSTM, LightGBM and GR4J",nse,0.5320
-4057,4,"Average of LSTM, LightGBM and GR4J",nse,0.3886
-4060,4,"Average of LSTM, LightGBM and GR4J",nse,0.4515
-4061,4,"Average of LSTM, LightGBM and GR4J",nse,0.3047
-4062,4,"Average of LSTM, LightGBM and GR4J",nse,0.3114
-4064,4,"Average of LSTM, LightGBM and GR4J",nse,0.6151
-5001,5,"Average of LSTM, LightGBM and GR4J",nse,0.3468
-5002,5,"Average of LSTM, LightGBM and GR4J",nse,0.3561
-5004,5,"Average of LSTM, LightGBM and GR4J",nse,-5.0224
-5005,5,"Average of LSTM, LightGBM and GR4J",nse,-7.8581
-5007,5,"Average of LSTM, LightGBM and GR4J",nse,-0.1440
-5008,5,"Average of LSTM, LightGBM and GR4J",nse,-0.1319
-5010,5,"Average of LSTM, LightGBM and GR4J",nse,0.5992
-5012,5,"Average of LSTM, LightGBM and GR4J",nse,-0.2618
-5014,5,"Average of LSTM, LightGBM and GR4J",nse,-8.7957
-5015,5,"Average of LSTM, LightGBM and GR4J",nse,0.1093
-5017,5,"Average of LSTM, LightGBM and GR4J",nse,0.5198
-5018,5,"Average of LSTM, LightGBM and GR4J",nse,-8.3310
-5021,5,"Average of LSTM, LightGBM and GR4J",nse,-1.7612
-5022,5,"Average of LSTM, LightGBM and GR4J",nse,-3.2500
-5023,5,"Average of LSTM, LightGBM and GR4J",nse,-22.1672
-5024,5,"Average of LSTM, LightGBM and GR4J",nse,0.4198
-5025,5,"Average of LSTM, LightGBM and GR4J",nse,-196.9127
-5027,5,"Average of LSTM, LightGBM and GR4J",nse,0.0557
-5028,5,"Average of LSTM, LightGBM and GR4J",nse,0.3429
-5029,5,"Average of LSTM, LightGBM and GR4J",nse,-0.1294
-6001,6,"Average of LSTM, LightGBM and GR4J",nse,0.7647
-6006,6,"Average of LSTM, LightGBM and GR4J",nse,0.7704
-6007,6,"Average of LSTM, LightGBM and GR4J",nse,0.6857
-6008,6,"Average of LSTM, LightGBM and GR4J",nse,0.7526
-7001,7,"Average of LSTM, LightGBM and GR4J",nse,0.4820
-7002,7,"Average of LSTM, LightGBM and GR4J",nse,0.7488
-7005,7,"Average of LSTM, LightGBM and GR4J",nse,0.7730
-7007,7,"Average of LSTM, LightGBM and GR4J",nse,0.7605
-7008,7,"Average of LSTM, LightGBM and GR4J",nse,0.3506
-7009,7,"Average of LSTM, LightGBM and GR4J",nse,0.3038
-7015,7,"Average of LSTM, LightGBM and GR4J",nse,0.7412
-8001,8,"Average of LSTM, LightGBM and GR4J",nse,-1.1997
-8003,8,"Average of LSTM, LightGBM and GR4J",nse,0.2969
-8005,8,"Average of LSTM, LightGBM and GR4J",nse,0.4619
-8006,8,"Average of LSTM, LightGBM and GR4J",nse,0.8051
-8009,8,"Average of LSTM, LightGBM and GR4J",nse,0.1216
-8011,8,"Average of LSTM, LightGBM and GR4J",nse,0.6628
-8013,8,"Average of LSTM, LightGBM and GR4J",nse,0.7749
-8016,8,"Average of LSTM, LightGBM and GR4J",nse,0.7359
-8020,8,"Average of LSTM, LightGBM and GR4J",nse,0.6033
-8021,8,"Average of LSTM, LightGBM and GR4J",nse,0.6810
-8023,8,"Average of LSTM, LightGBM and GR4J",nse,-1.0897
-8028,8,"Average of LSTM, LightGBM and GR4J",nse,0.6465
-8029,8,"Average of LSTM, LightGBM and GR4J",nse,0.7181
-8030,8,"Average of LSTM, LightGBM and GR4J",nse,0.5657
-8031,8,"Average of LSTM, LightGBM and GR4J",nse,0.6149
-8034,8,"Average of LSTM, LightGBM and GR4J",nse,0.7781
-8036,8,"Average of LSTM, LightGBM and GR4J",nse,0.6799
-8038,8,"Average of LSTM, LightGBM and GR4J",nse,0.7440
-9001,9,"Average of LSTM, LightGBM and GR4J",nse,0.0950
-9002,9,"Average of LSTM, LightGBM and GR4J",nse,0.2695
-9005,9,"Average of LSTM, LightGBM and GR4J",nse,-7.1314
-9008,9,"Average of LSTM, LightGBM and GR4J",nse,0.2591
-9011,9,"Average of LSTM, LightGBM and GR4J",nse,-122.3088
-9012,9,"Average of LSTM, LightGBM and GR4J",nse,-6.0833
-10004,10,"Average of LSTM, LightGBM and GR4J",nse,0.4161
-10005,10,"Average of LSTM, LightGBM and GR4J",nse,0.2423
-10008,10,"Average of LSTM, LightGBM and GR4J",nse,0.5721
-10010,10,"Average of LSTM, LightGBM and GR4J",nse,0.3490
-10011,10,"Average of LSTM, LightGBM and GR4J",nse,0.2015
-10013,10,"Average of LSTM, LightGBM and GR4J",nse,0.0111
-10014,10,"Average of LSTM, LightGBM and GR4J",nse,-0.4159
-11001,11,"Average of LSTM, LightGBM and GR4J",nse,0.2520
-11006,11,"Average of LSTM, LightGBM and GR4J",nse,0.5136
-11007,11,"Average of LSTM, LightGBM and GR4J",nse,-0.2222
-11010,11,"Average of LSTM, LightGBM and GR4J",nse,0.1438
-12004,12,"Average of LSTM, LightGBM and GR4J",nse,0.6466
-12006,12,"Average of LSTM, LightGBM and GR4J",nse,0.5982
-12009,12,"Average of LSTM, LightGBM and GR4J",nse,0.4085
-12012,12,"Average of LSTM, LightGBM and GR4J",nse,0.2773
-12015,12,"Average of LSTM, LightGBM and GR4J",nse,0.3693
-12016,12,"Average of LSTM, LightGBM and GR4J",nse,0.4394
-12018,12,"Average of LSTM, LightGBM and GR4J",nse,0.4239
-12020,12,"Average of LSTM, LightGBM and GR4J",nse,0.2784
-12025,12,"Average of LSTM, LightGBM and GR4J",nse,0.7420
-12026,12,"Average of LSTM, LightGBM and GR4J",nse,0.7574
-12029,12,"Average of LSTM, LightGBM and GR4J",nse,0.4372
-12035,12,"Average of LSTM, LightGBM and GR4J",nse,0.4712
-12036,12,"Average of LSTM, LightGBM and GR4J",nse,0.5981
-12038,12,"Average of LSTM, LightGBM and GR4J",nse,0.5113
-12043,12,"Average of LSTM, LightGBM and GR4J",nse,0.7078
-12046,12,"Average of LSTM, LightGBM and GR4J",nse,0.6439
-13004,13,"Average of LSTM, LightGBM and GR4J",nse,0.3696
-13008,13,"Average of LSTM, LightGBM and GR4J",nse,0.4563
-13010,13,"Average of LSTM, LightGBM and GR4J",nse,0.6436
-13016,13,"Average of LSTM, LightGBM and GR4J",nse,0.5759
-13025,13,"Average of LSTM, LightGBM and GR4J",nse,0.6634
-14003,14,"Average of LSTM, LightGBM and GR4J",nse,0.7141
-14004,14,"Average of LSTM, LightGBM and GR4J",nse,0.6759
-14008,14,"Average of LSTM, LightGBM and GR4J",nse,0.5267
-14009,14,"Average of LSTM, LightGBM and GR4J",nse,0.5074
-14011,14,"Average of LSTM, LightGBM and GR4J",nse,0.6175
-14012,14,"Average of LSTM, LightGBM and GR4J",nse,0.7677
-14014,14,"Average of LSTM, LightGBM and GR4J",nse,0.5622
-14015,14,"Average of LSTM, LightGBM and GR4J",nse,0.4725
-15001,15,"Average of LSTM, LightGBM and GR4J",nse,0.8291
-15003,15,"Average of LSTM, LightGBM and GR4J",nse,-0.1058
-15005,15,"Average of LSTM, LightGBM and GR4J",nse,0.7356
-15006,15,"Average of LSTM, LightGBM and GR4J",nse,0.7399
-15007,15,"Average of LSTM, LightGBM and GR4J",nse,0.4371
-15009,15,"Average of LSTM, LightGBM and GR4J",nse,0.8396
-15010,15,"Average of LSTM, LightGBM and GR4J",nse,0.6192
-15012,15,"Average of LSTM, LightGBM and GR4J",nse,0.6965
-15013,15,"Average of LSTM, LightGBM and GR4J",nse,0.7446
-15014,15,"Average of LSTM, LightGBM and GR4J",nse,0.6687
-15016,15,"Average of LSTM, LightGBM and GR4J",nse,0.6781
-15017,15,"Average of LSTM, LightGBM and GR4J",nse,0.5413
-15018,15,"Average of LSTM, LightGBM and GR4J",nse,-0.0753
-15020,15,"Average of LSTM, LightGBM and GR4J",nse,-0.1082
-15021,15,"Average of LSTM, LightGBM and GR4J",nse,0.6075
-15022,15,"Average of LSTM, LightGBM and GR4J",nse,0.4843
-15030,15,"Average of LSTM, LightGBM and GR4J",nse,0.6051
-15031,15,"Average of LSTM, LightGBM and GR4J",nse,-2.0944
-16001,16,"Average of LSTM, LightGBM and GR4J",nse,0.5043
-16004,16,"Average of LSTM, LightGBM and GR4J",nse,0.5517
-16007,16,"Average of LSTM, LightGBM and GR4J",nse,0.5887
-16012,16,"Average of LSTM, LightGBM and GR4J",nse,0.8452
-16014,16,"Average of LSTM, LightGBM and GR4J",nse,0.5664
-17001,17,"Average of LSTM, LightGBM and GR4J",nse,-0.5510
-17003,17,"Average of LSTM, LightGBM and GR4J",nse,0.1703
-17005,17,"Average of LSTM, LightGBM and GR4J",nse,-3.8293
-17006,17,"Average of LSTM, LightGBM and GR4J",nse,0.1326
-17007,17,"Average of LSTM, LightGBM and GR4J",nse,-218.8455
-17009,17,"Average of LSTM, LightGBM and GR4J",nse,0.2329
-17011,17,"Average of LSTM, LightGBM and GR4J",nse,0.0045
-17012,17,"Average of LSTM, LightGBM and GR4J",nse,0.5555
-17015,17,"Average of LSTM, LightGBM and GR4J",nse,-46.1330
-17019,17,"Average of LSTM, LightGBM and GR4J",nse,-0.5275
-17022,17,"Average of LSTM, LightGBM and GR4J",nse,-3.6289
-17024,17,"Average of LSTM, LightGBM and GR4J",nse,-1.1707
+4003,4,"Average of LSTM, LightGBM and GR4J",nse,0.3654
+4004,4,"Average of LSTM, LightGBM and GR4J",nse,0.5176
+4005,4,"Average of LSTM, LightGBM and GR4J",nse,0.2121
+4006,4,"Average of LSTM, LightGBM and GR4J",nse,0.6740
+4007,4,"Average of LSTM, LightGBM and GR4J",nse,0.3807
+4012,4,"Average of LSTM, LightGBM and GR4J",nse,0.3634
+4013,4,"Average of LSTM, LightGBM and GR4J",nse,0.1763
+4015,4,"Average of LSTM, LightGBM and GR4J",nse,-0.7377
+4016,4,"Average of LSTM, LightGBM and GR4J",nse,0.6338
+4017,4,"Average of LSTM, LightGBM and GR4J",nse,0.2890
+4021,4,"Average of LSTM, LightGBM and GR4J",nse,0.5580
+4022,4,"Average of LSTM, LightGBM and GR4J",nse,0.7415
+4023,4,"Average of LSTM, LightGBM and GR4J",nse,0.1450
+4025,4,"Average of LSTM, LightGBM and GR4J",nse,-1.3863
+4026,4,"Average of LSTM, LightGBM and GR4J",nse,0.4123
+4028,4,"Average of LSTM, LightGBM and GR4J",nse,0.5285
+4030,4,"Average of LSTM, LightGBM and GR4J",nse,0.7114
+4031,4,"Average of LSTM, LightGBM and GR4J",nse,0.5410
+4032,4,"Average of LSTM, LightGBM and GR4J",nse,0.0667
+4038,4,"Average of LSTM, LightGBM and GR4J",nse,0.2914
+4041,4,"Average of LSTM, LightGBM and GR4J",nse,-5.3612
+4044,4,"Average of LSTM, LightGBM and GR4J",nse,0.0756
+4049,4,"Average of LSTM, LightGBM and GR4J",nse,0.3892
+4050,4,"Average of LSTM, LightGBM and GR4J",nse,0.7707
+4054,4,"Average of LSTM, LightGBM and GR4J",nse,0.4328
+4055,4,"Average of LSTM, LightGBM and GR4J",nse,0.5458
+4057,4,"Average of LSTM, LightGBM and GR4J",nse,0.3775
+4060,4,"Average of LSTM, LightGBM and GR4J",nse,0.4672
+4061,4,"Average of LSTM, LightGBM and GR4J",nse,0.3053
+4062,4,"Average of LSTM, LightGBM and GR4J",nse,0.3226
+4064,4,"Average of LSTM, LightGBM and GR4J",nse,0.6130
+5001,5,"Average of LSTM, LightGBM and GR4J",nse,0.3494
+5002,5,"Average of LSTM, LightGBM and GR4J",nse,0.3759
+5004,5,"Average of LSTM, LightGBM and GR4J",nse,-4.3089
+5005,5,"Average of LSTM, LightGBM and GR4J",nse,-7.7560
+5007,5,"Average of LSTM, LightGBM and GR4J",nse,-0.1220
+5008,5,"Average of LSTM, LightGBM and GR4J",nse,-0.1853
+5010,5,"Average of LSTM, LightGBM and GR4J",nse,0.5915
+5012,5,"Average of LSTM, LightGBM and GR4J",nse,-0.2580
+5014,5,"Average of LSTM, LightGBM and GR4J",nse,-8.6655
+5015,5,"Average of LSTM, LightGBM and GR4J",nse,0.0968
+5017,5,"Average of LSTM, LightGBM and GR4J",nse,0.5183
+5018,5,"Average of LSTM, LightGBM and GR4J",nse,-7.9935
+5021,5,"Average of LSTM, LightGBM and GR4J",nse,-1.6948
+5022,5,"Average of LSTM, LightGBM and GR4J",nse,-3.0963
+5023,5,"Average of LSTM, LightGBM and GR4J",nse,-23.1627
+5024,5,"Average of LSTM, LightGBM and GR4J",nse,0.4216
+5025,5,"Average of LSTM, LightGBM and GR4J",nse,-193.8226
+5027,5,"Average of LSTM, LightGBM and GR4J",nse,0.1008
+5028,5,"Average of LSTM, LightGBM and GR4J",nse,0.3237
+5029,5,"Average of LSTM, LightGBM and GR4J",nse,-0.1357
+6001,6,"Average of LSTM, LightGBM and GR4J",nse,0.7657
+6006,6,"Average of LSTM, LightGBM and GR4J",nse,0.7671
+6007,6,"Average of LSTM, LightGBM and GR4J",nse,0.6858
+6008,6,"Average of LSTM, LightGBM and GR4J",nse,0.7462
+7001,7,"Average of LSTM, LightGBM and GR4J",nse,0.4895
+7002,7,"Average of LSTM, LightGBM and GR4J",nse,0.7393
+7005,7,"Average of LSTM, LightGBM and GR4J",nse,0.7765
+7007,7,"Average of LSTM, LightGBM and GR4J",nse,0.7584
+7008,7,"Average of LSTM, LightGBM and GR4J",nse,0.3259
+7009,7,"Average of LSTM, LightGBM and GR4J",nse,0.3246
+7015,7,"Average of LSTM, LightGBM and GR4J",nse,0.7455
+8001,8,"Average of LSTM, LightGBM and GR4J",nse,-1.3919
+8003,8,"Average of LSTM, LightGBM and GR4J",nse,0.3226
+8005,8,"Average of LSTM, LightGBM and GR4J",nse,0.4625
+8006,8,"Average of LSTM, LightGBM and GR4J",nse,0.8116
+8009,8,"Average of LSTM, LightGBM and GR4J",nse,0.1913
+8011,8,"Average of LSTM, LightGBM and GR4J",nse,0.6742
+8013,8,"Average of LSTM, LightGBM and GR4J",nse,0.7669
+8016,8,"Average of LSTM, LightGBM and GR4J",nse,0.7396
+8020,8,"Average of LSTM, LightGBM and GR4J",nse,0.6026
+8021,8,"Average of LSTM, LightGBM and GR4J",nse,0.6796
+8023,8,"Average of LSTM, LightGBM and GR4J",nse,-0.9696
+8028,8,"Average of LSTM, LightGBM and GR4J",nse,0.6556
+8029,8,"Average of LSTM, LightGBM and GR4J",nse,0.7127
+8030,8,"Average of LSTM, LightGBM and GR4J",nse,0.5570
+8031,8,"Average of LSTM, LightGBM and GR4J",nse,0.6152
+8034,8,"Average of LSTM, LightGBM and GR4J",nse,0.7845
+8036,8,"Average of LSTM, LightGBM and GR4J",nse,0.6686
+8038,8,"Average of LSTM, LightGBM and GR4J",nse,0.7459
+9001,9,"Average of LSTM, LightGBM and GR4J",nse,0.0953
+9002,9,"Average of LSTM, LightGBM and GR4J",nse,0.2904
+9005,9,"Average of LSTM, LightGBM and GR4J",nse,-7.2681
+9008,9,"Average of LSTM, LightGBM and GR4J",nse,0.2480
+9011,9,"Average of LSTM, LightGBM and GR4J",nse,-111.7076
+9012,9,"Average of LSTM, LightGBM and GR4J",nse,-5.7118
+10004,10,"Average of LSTM, LightGBM and GR4J",nse,0.4197
+10005,10,"Average of LSTM, LightGBM and GR4J",nse,0.2143
+10008,10,"Average of LSTM, LightGBM and GR4J",nse,0.5627
+10010,10,"Average of LSTM, LightGBM and GR4J",nse,0.3624
+10011,10,"Average of LSTM, LightGBM and GR4J",nse,0.2000
+10013,10,"Average of LSTM, LightGBM and GR4J",nse,0.0982
+10014,10,"Average of LSTM, LightGBM and GR4J",nse,-0.3075
+11001,11,"Average of LSTM, LightGBM and GR4J",nse,0.2815
+11006,11,"Average of LSTM, LightGBM and GR4J",nse,0.5091
+11007,11,"Average of LSTM, LightGBM and GR4J",nse,-0.1579
+11010,11,"Average of LSTM, LightGBM and GR4J",nse,0.1548
+12004,12,"Average of LSTM, LightGBM and GR4J",nse,0.6461
+12006,12,"Average of LSTM, LightGBM and GR4J",nse,0.5872
+12009,12,"Average of LSTM, LightGBM and GR4J",nse,0.4203
+12012,12,"Average of LSTM, LightGBM and GR4J",nse,0.2862
+12015,12,"Average of LSTM, LightGBM and GR4J",nse,0.3651
+12016,12,"Average of LSTM, LightGBM and GR4J",nse,0.4340
+12018,12,"Average of LSTM, LightGBM and GR4J",nse,0.4246
+12020,12,"Average of LSTM, LightGBM and GR4J",nse,0.2671
+12025,12,"Average of LSTM, LightGBM and GR4J",nse,0.7327
+12026,12,"Average of LSTM, LightGBM and GR4J",nse,0.7522
+12029,12,"Average of LSTM, LightGBM and GR4J",nse,0.4347
+12035,12,"Average of LSTM, LightGBM and GR4J",nse,0.4621
+12036,12,"Average of LSTM, LightGBM and GR4J",nse,0.5951
+12038,12,"Average of LSTM, LightGBM and GR4J",nse,0.5072
+12043,12,"Average of LSTM, LightGBM and GR4J",nse,0.7082
+12046,12,"Average of LSTM, LightGBM and GR4J",nse,0.6288
+13004,13,"Average of LSTM, LightGBM and GR4J",nse,0.3624
+13008,13,"Average of LSTM, LightGBM and GR4J",nse,0.4408
+13010,13,"Average of LSTM, LightGBM and GR4J",nse,0.6343
+13016,13,"Average of LSTM, LightGBM and GR4J",nse,0.5633
+13025,13,"Average of LSTM, LightGBM and GR4J",nse,0.6562
+14003,14,"Average of LSTM, LightGBM and GR4J",nse,0.7103
+14004,14,"Average of LSTM, LightGBM and GR4J",nse,0.6738
+14008,14,"Average of LSTM, LightGBM and GR4J",nse,0.5290
+14009,14,"Average of LSTM, LightGBM and GR4J",nse,0.5025
+14011,14,"Average of LSTM, LightGBM and GR4J",nse,0.6128
+14012,14,"Average of LSTM, LightGBM and GR4J",nse,0.7621
+14014,14,"Average of LSTM, LightGBM and GR4J",nse,0.5599
+14015,14,"Average of LSTM, LightGBM and GR4J",nse,0.4716
+15001,15,"Average of LSTM, LightGBM and GR4J",nse,0.8153
+15003,15,"Average of LSTM, LightGBM and GR4J",nse,-0.0873
+15005,15,"Average of LSTM, LightGBM and GR4J",nse,0.7249
+15006,15,"Average of LSTM, LightGBM and GR4J",nse,0.7396
+15007,15,"Average of LSTM, LightGBM and GR4J",nse,0.4517
+15009,15,"Average of LSTM, LightGBM and GR4J",nse,0.8367
+15010,15,"Average of LSTM, LightGBM and GR4J",nse,0.6426
+15012,15,"Average of LSTM, LightGBM and GR4J",nse,0.6930
+15013,15,"Average of LSTM, LightGBM and GR4J",nse,0.7250
+15014,15,"Average of LSTM, LightGBM and GR4J",nse,0.6633
+15016,15,"Average of LSTM, LightGBM and GR4J",nse,0.6734
+15017,15,"Average of LSTM, LightGBM and GR4J",nse,0.5247
+15018,15,"Average of LSTM, LightGBM and GR4J",nse,-0.0812
+15020,15,"Average of LSTM, LightGBM and GR4J",nse,-0.0884
+15021,15,"Average of LSTM, LightGBM and GR4J",nse,0.5927
+15022,15,"Average of LSTM, LightGBM and GR4J",nse,0.4717
+15030,15,"Average of LSTM, LightGBM and GR4J",nse,0.6056
+15031,15,"Average of LSTM, LightGBM and GR4J",nse,-2.1904
+16001,16,"Average of LSTM, LightGBM and GR4J",nse,0.4962
+16004,16,"Average of LSTM, LightGBM and GR4J",nse,0.5605
+16007,16,"Average of LSTM, LightGBM and GR4J",nse,0.5944
+16012,16,"Average of LSTM, LightGBM and GR4J",nse,0.8484
+16014,16,"Average of LSTM, LightGBM and GR4J",nse,0.5924
+17001,17,"Average of LSTM, LightGBM and GR4J",nse,-0.4794
+17003,17,"Average of LSTM, LightGBM and GR4J",nse,0.1672
+17005,17,"Average of LSTM, LightGBM and GR4J",nse,-3.3268
+17006,17,"Average of LSTM, LightGBM and GR4J",nse,0.1228
+17007,17,"Average of LSTM, LightGBM and GR4J",nse,-204.4457
+17009,17,"Average of LSTM, LightGBM and GR4J",nse,0.3387
+17011,17,"Average of LSTM, LightGBM and GR4J",nse,0.0254
+17012,17,"Average of LSTM, LightGBM and GR4J",nse,0.6124
+17015,17,"Average of LSTM, LightGBM and GR4J",nse,-44.7257
+17019,17,"Average of LSTM, LightGBM and GR4J",nse,-0.4596
+17022,17,"Average of LSTM, LightGBM and GR4J",nse,-3.0879
+17024,17,"Average of LSTM, LightGBM and GR4J",nse,-1.0075
 3002,3,"Average of LSTM, LightGBM and GR4J",volume_error,0.2836
 3005,3,"Average of LSTM, LightGBM and GR4J",volume_error,0.1175
 3008,3,"Average of LSTM, LightGBM and GR4J",volume_error,0.1654
@@ -4710,164 +4710,164 @@ catchment,system,model,score,value
 3105,3,"Average of LSTM, LightGBM and GR4J",volume_error,0.1489
 3109,3,"Average of LSTM, LightGBM and GR4J",volume_error,1.1755
 3110,3,"Average of LSTM, LightGBM and GR4J",volume_error,1.1865
-4003,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.5716
-4004,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.0637
-4005,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.3814
-4006,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.1806
-4007,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.4451
-4012,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.2489
-4013,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.0533
-4015,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.6028
-4016,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.2936
-4017,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.6339
-4021,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.3236
-4022,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.0870
-4023,4,"Average of LSTM, LightGBM and GR4J",volume_error,1.3948
-4025,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.9175
-4026,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.5872
-4028,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.2916
-4030,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.1629
-4031,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.0011
-4032,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.0000
-4038,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.6663
-4041,4,"Average of LSTM, LightGBM and GR4J",volume_error,1.1315
-4044,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.4556
-4049,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.2396
-4050,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.0046
-4054,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.5555
-4055,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.3633
-4057,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.1159
-4060,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.3450
-4061,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.3204
-4062,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.1908
-4064,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.0782
-5001,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.0911
-5002,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.3767
-5004,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.8871
-5005,5,"Average of LSTM, LightGBM and GR4J",volume_error,7.7488
-5007,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.2435
-5008,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.2337
-5010,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.3815
-5012,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.2554
-5014,5,"Average of LSTM, LightGBM and GR4J",volume_error,5.0114
-5015,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.5050
-5017,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.4877
-5018,5,"Average of LSTM, LightGBM and GR4J",volume_error,2.2026
-5021,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.1111
-5022,5,"Average of LSTM, LightGBM and GR4J",volume_error,1.8501
-5023,5,"Average of LSTM, LightGBM and GR4J",volume_error,15.3793
-5024,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.0993
-5025,5,"Average of LSTM, LightGBM and GR4J",volume_error,23.6883
-5027,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.2229
-5028,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.2996
-5029,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.2573
-6001,6,"Average of LSTM, LightGBM and GR4J",volume_error,0.0378
-6006,6,"Average of LSTM, LightGBM and GR4J",volume_error,0.2721
-6007,6,"Average of LSTM, LightGBM and GR4J",volume_error,0.3055
-6008,6,"Average of LSTM, LightGBM and GR4J",volume_error,0.2146
-7001,7,"Average of LSTM, LightGBM and GR4J",volume_error,0.0645
-7002,7,"Average of LSTM, LightGBM and GR4J",volume_error,0.1592
-7005,7,"Average of LSTM, LightGBM and GR4J",volume_error,0.1263
-7007,7,"Average of LSTM, LightGBM and GR4J",volume_error,0.0143
-7008,7,"Average of LSTM, LightGBM and GR4J",volume_error,0.4868
-7009,7,"Average of LSTM, LightGBM and GR4J",volume_error,0.1878
-7015,7,"Average of LSTM, LightGBM and GR4J",volume_error,0.0875
-8001,8,"Average of LSTM, LightGBM and GR4J",volume_error,1.4481
-8003,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.9405
-8005,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.0800
-8006,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.1090
-8009,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.7303
-8011,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.0820
-8013,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.1669
-8016,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.2828
-8020,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.2630
-8021,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.1751
-8023,8,"Average of LSTM, LightGBM and GR4J",volume_error,1.0121
-8028,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.2435
-8029,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.2684
-8030,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.0927
-8031,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.0020
-8034,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.1270
-8036,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.0325
-8038,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.0160
-9001,9,"Average of LSTM, LightGBM and GR4J",volume_error,0.8145
-9002,9,"Average of LSTM, LightGBM and GR4J",volume_error,0.5446
-9005,9,"Average of LSTM, LightGBM and GR4J",volume_error,6.5728
-9008,9,"Average of LSTM, LightGBM and GR4J",volume_error,0.1757
-9011,9,"Average of LSTM, LightGBM and GR4J",volume_error,47.9369
-9012,9,"Average of LSTM, LightGBM and GR4J",volume_error,8.6954
-10004,10,"Average of LSTM, LightGBM and GR4J",volume_error,0.4084
-10005,10,"Average of LSTM, LightGBM and GR4J",volume_error,0.3910
-10008,10,"Average of LSTM, LightGBM and GR4J",volume_error,0.0649
-10010,10,"Average of LSTM, LightGBM and GR4J",volume_error,0.5459
-10011,10,"Average of LSTM, LightGBM and GR4J",volume_error,0.2687
-10013,10,"Average of LSTM, LightGBM and GR4J",volume_error,0.2670
-10014,10,"Average of LSTM, LightGBM and GR4J",volume_error,0.0806
-11001,11,"Average of LSTM, LightGBM and GR4J",volume_error,1.2592
-11006,11,"Average of LSTM, LightGBM and GR4J",volume_error,0.0902
-11007,11,"Average of LSTM, LightGBM and GR4J",volume_error,1.0591
-11010,11,"Average of LSTM, LightGBM and GR4J",volume_error,0.0646
-12004,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.3243
-12006,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.2479
-12009,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.4058
-12012,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.3779
-12015,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.0831
-12016,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.3049
-12018,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.5952
-12020,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.5201
-12025,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.2262
-12026,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.2564
-12029,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.3583
-12035,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.3609
-12036,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.2474
-12038,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.4016
-12043,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.2826
-12046,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.3848
-13004,13,"Average of LSTM, LightGBM and GR4J",volume_error,0.5148
-13008,13,"Average of LSTM, LightGBM and GR4J",volume_error,0.2880
-13010,13,"Average of LSTM, LightGBM and GR4J",volume_error,0.0290
-13016,13,"Average of LSTM, LightGBM and GR4J",volume_error,0.2505
-13025,13,"Average of LSTM, LightGBM and GR4J",volume_error,0.0039
-14003,14,"Average of LSTM, LightGBM and GR4J",volume_error,0.2186
-14004,14,"Average of LSTM, LightGBM and GR4J",volume_error,0.2507
-14008,14,"Average of LSTM, LightGBM and GR4J",volume_error,0.2451
-14009,14,"Average of LSTM, LightGBM and GR4J",volume_error,0.2466
-14011,14,"Average of LSTM, LightGBM and GR4J",volume_error,0.1166
-14012,14,"Average of LSTM, LightGBM and GR4J",volume_error,0.1970
-14014,14,"Average of LSTM, LightGBM and GR4J",volume_error,0.0105
-14015,14,"Average of LSTM, LightGBM and GR4J",volume_error,0.3759
-15001,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.0892
-15003,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.4566
-15005,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.0243
-15006,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.1255
-15007,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.0993
-15009,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.0356
-15010,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.1353
-15012,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.0242
-15013,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.2175
-15014,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.1307
-15016,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.0073
-15017,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.4420
-15018,15,"Average of LSTM, LightGBM and GR4J",volume_error,2.2362
-15020,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.1220
-15021,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.3885
-15022,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.1111
-15030,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.0109
-15031,15,"Average of LSTM, LightGBM and GR4J",volume_error,1.8521
-16001,16,"Average of LSTM, LightGBM and GR4J",volume_error,0.2654
-16004,16,"Average of LSTM, LightGBM and GR4J",volume_error,0.4671
-16007,16,"Average of LSTM, LightGBM and GR4J",volume_error,0.2695
-16012,16,"Average of LSTM, LightGBM and GR4J",volume_error,0.2228
-16014,16,"Average of LSTM, LightGBM and GR4J",volume_error,0.1525
-17001,17,"Average of LSTM, LightGBM and GR4J",volume_error,1.0868
-17003,17,"Average of LSTM, LightGBM and GR4J",volume_error,0.4812
-17005,17,"Average of LSTM, LightGBM and GR4J",volume_error,5.0019
-17006,17,"Average of LSTM, LightGBM and GR4J",volume_error,0.5290
-17007,17,"Average of LSTM, LightGBM and GR4J",volume_error,47.3924
-17009,17,"Average of LSTM, LightGBM and GR4J",volume_error,1.5336
-17011,17,"Average of LSTM, LightGBM and GR4J",volume_error,0.0269
-17012,17,"Average of LSTM, LightGBM and GR4J",volume_error,0.8070
-17015,17,"Average of LSTM, LightGBM and GR4J",volume_error,17.6403
-17019,17,"Average of LSTM, LightGBM and GR4J",volume_error,0.5706
-17022,17,"Average of LSTM, LightGBM and GR4J",volume_error,3.1642
-17024,17,"Average of LSTM, LightGBM and GR4J",volume_error,3.2132
+4003,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.5854
+4004,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.0476
+4005,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.3896
+4006,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.2187
+4007,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.4388
+4012,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.2535
+4013,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.0641
+4015,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.6236
+4016,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.2835
+4017,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.6405
+4021,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.3450
+4022,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.0841
+4023,4,"Average of LSTM, LightGBM and GR4J",volume_error,1.4426
+4025,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.9256
+4026,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.5956
+4028,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.2852
+4030,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.1355
+4031,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.0132
+4032,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.0161
+4038,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.7149
+4041,4,"Average of LSTM, LightGBM and GR4J",volume_error,1.0694
+4044,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.4920
+4049,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.2690
+4050,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.0180
+4054,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.5390
+4055,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.3914
+4057,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.1884
+4060,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.3594
+4061,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.3357
+4062,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.1774
+4064,4,"Average of LSTM, LightGBM and GR4J",volume_error,0.0605
+5001,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.0581
+5002,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.3593
+5004,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.8082
+5005,5,"Average of LSTM, LightGBM and GR4J",volume_error,7.3416
+5007,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.2196
+5008,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.2370
+5010,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.3980
+5012,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.2425
+5014,5,"Average of LSTM, LightGBM and GR4J",volume_error,5.1372
+5015,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.5166
+5017,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.4768
+5018,5,"Average of LSTM, LightGBM and GR4J",volume_error,2.1579
+5021,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.0948
+5022,5,"Average of LSTM, LightGBM and GR4J",volume_error,1.8023
+5023,5,"Average of LSTM, LightGBM and GR4J",volume_error,15.1651
+5024,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.1094
+5025,5,"Average of LSTM, LightGBM and GR4J",volume_error,24.2686
+5027,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.2149
+5028,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.3515
+5029,5,"Average of LSTM, LightGBM and GR4J",volume_error,0.2772
+6001,6,"Average of LSTM, LightGBM and GR4J",volume_error,0.0352
+6006,6,"Average of LSTM, LightGBM and GR4J",volume_error,0.2867
+6007,6,"Average of LSTM, LightGBM and GR4J",volume_error,0.3037
+6008,6,"Average of LSTM, LightGBM and GR4J",volume_error,0.2354
+7001,7,"Average of LSTM, LightGBM and GR4J",volume_error,0.0601
+7002,7,"Average of LSTM, LightGBM and GR4J",volume_error,0.1463
+7005,7,"Average of LSTM, LightGBM and GR4J",volume_error,0.1052
+7007,7,"Average of LSTM, LightGBM and GR4J",volume_error,0.0093
+7008,7,"Average of LSTM, LightGBM and GR4J",volume_error,0.4979
+7009,7,"Average of LSTM, LightGBM and GR4J",volume_error,0.1488
+7015,7,"Average of LSTM, LightGBM and GR4J",volume_error,0.0730
+8001,8,"Average of LSTM, LightGBM and GR4J",volume_error,1.4813
+8003,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.9528
+8005,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.0533
+8006,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.1300
+8009,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.7242
+8011,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.1206
+8013,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.1854
+8016,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.2837
+8020,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.3004
+8021,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.1619
+8023,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.9799
+8028,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.2238
+8029,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.2623
+8030,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.0907
+8031,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.0051
+8034,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.1623
+8036,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.0020
+8038,8,"Average of LSTM, LightGBM and GR4J",volume_error,0.0022
+9001,9,"Average of LSTM, LightGBM and GR4J",volume_error,0.8066
+9002,9,"Average of LSTM, LightGBM and GR4J",volume_error,0.5161
+9005,9,"Average of LSTM, LightGBM and GR4J",volume_error,6.7872
+9008,9,"Average of LSTM, LightGBM and GR4J",volume_error,0.2084
+9011,9,"Average of LSTM, LightGBM and GR4J",volume_error,45.4428
+9012,9,"Average of LSTM, LightGBM and GR4J",volume_error,8.4186
+10004,10,"Average of LSTM, LightGBM and GR4J",volume_error,0.3970
+10005,10,"Average of LSTM, LightGBM and GR4J",volume_error,0.3696
+10008,10,"Average of LSTM, LightGBM and GR4J",volume_error,0.0844
+10010,10,"Average of LSTM, LightGBM and GR4J",volume_error,0.5427
+10011,10,"Average of LSTM, LightGBM and GR4J",volume_error,0.2760
+10013,10,"Average of LSTM, LightGBM and GR4J",volume_error,0.2501
+10014,10,"Average of LSTM, LightGBM and GR4J",volume_error,0.0306
+11001,11,"Average of LSTM, LightGBM and GR4J",volume_error,1.2538
+11006,11,"Average of LSTM, LightGBM and GR4J",volume_error,0.0991
+11007,11,"Average of LSTM, LightGBM and GR4J",volume_error,1.0677
+11010,11,"Average of LSTM, LightGBM and GR4J",volume_error,0.0652
+12004,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.3245
+12006,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.2371
+12009,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.4213
+12012,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.3560
+12015,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.1226
+12016,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.3045
+12018,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.5971
+12020,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.5321
+12025,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.2384
+12026,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.2545
+12029,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.3642
+12035,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.3721
+12036,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.2484
+12038,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.4005
+12043,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.2839
+12046,12,"Average of LSTM, LightGBM and GR4J",volume_error,0.3894
+13004,13,"Average of LSTM, LightGBM and GR4J",volume_error,0.5195
+13008,13,"Average of LSTM, LightGBM and GR4J",volume_error,0.2970
+13010,13,"Average of LSTM, LightGBM and GR4J",volume_error,0.0529
+13016,13,"Average of LSTM, LightGBM and GR4J",volume_error,0.2699
+13025,13,"Average of LSTM, LightGBM and GR4J",volume_error,0.0190
+14003,14,"Average of LSTM, LightGBM and GR4J",volume_error,0.2418
+14004,14,"Average of LSTM, LightGBM and GR4J",volume_error,0.2396
+14008,14,"Average of LSTM, LightGBM and GR4J",volume_error,0.2265
+14009,14,"Average of LSTM, LightGBM and GR4J",volume_error,0.2500
+14011,14,"Average of LSTM, LightGBM and GR4J",volume_error,0.1272
+14012,14,"Average of LSTM, LightGBM and GR4J",volume_error,0.1847
+14014,14,"Average of LSTM, LightGBM and GR4J",volume_error,0.0085
+14015,14,"Average of LSTM, LightGBM and GR4J",volume_error,0.3795
+15001,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.1169
+15003,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.4678
+15005,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.0079
+15006,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.1423
+15007,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.0932
+15009,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.0804
+15010,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.1478
+15012,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.0336
+15013,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.1952
+15014,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.1398
+15016,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.0099
+15017,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.4483
+15018,15,"Average of LSTM, LightGBM and GR4J",volume_error,2.1428
+15020,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.1448
+15021,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.3964
+15022,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.1375
+15030,15,"Average of LSTM, LightGBM and GR4J",volume_error,0.0132
+15031,15,"Average of LSTM, LightGBM and GR4J",volume_error,1.8739
+16001,16,"Average of LSTM, LightGBM and GR4J",volume_error,0.2642
+16004,16,"Average of LSTM, LightGBM and GR4J",volume_error,0.4806
+16007,16,"Average of LSTM, LightGBM and GR4J",volume_error,0.3011
+16012,16,"Average of LSTM, LightGBM and GR4J",volume_error,0.2485
+16014,16,"Average of LSTM, LightGBM and GR4J",volume_error,0.1366
+17001,17,"Average of LSTM, LightGBM and GR4J",volume_error,0.9661
+17003,17,"Average of LSTM, LightGBM and GR4J",volume_error,0.3845
+17005,17,"Average of LSTM, LightGBM and GR4J",volume_error,4.9251
+17006,17,"Average of LSTM, LightGBM and GR4J",volume_error,0.5499
+17007,17,"Average of LSTM, LightGBM and GR4J",volume_error,46.2293
+17009,17,"Average of LSTM, LightGBM and GR4J",volume_error,1.5518
+17011,17,"Average of LSTM, LightGBM and GR4J",volume_error,0.0152
+17012,17,"Average of LSTM, LightGBM and GR4J",volume_error,0.7691
+17015,17,"Average of LSTM, LightGBM and GR4J",volume_error,17.5552
+17019,17,"Average of LSTM, LightGBM and GR4J",volume_error,0.5833
+17022,17,"Average of LSTM, LightGBM and GR4J",volume_error,3.1326
+17024,17,"Average of LSTM, LightGBM and GR4J",volume_error,3.1978

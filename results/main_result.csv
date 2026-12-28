@@ -11,9 +11,9 @@ LSTM,Trusted GR4J blend,August minus February,0.0529,-0.0010,0.0793,197
 LSTM,Fine-tuned LSTM,30 days in August against none,0.0396,0.0282,0.0550,202
 LSTM,Fine-tuned LSTM,30 days in February against none,0.0173,0.0094,0.0250,198
 LSTM,Fine-tuned LSTM,August minus February,0.0250,0.0116,0.0318,197
-Average,Trusted ratio,30 days in August against none,0.0297,0.0076,0.1031,202
+Average,Trusted ratio,30 days in August against none,0.0449,0.0026,0.1016,202
 Average,Trusted ratio,30 days in February against none,0.0000,0.0000,0.0000,198
-Average,Trusted ratio,August minus February,0.0245,0.0036,0.1056,197
-Average,Trusted GR4J blend,30 days in August against none,0.0500,0.0058,0.0966,202
-Average,Trusted GR4J blend,30 days in February against none,0.0029,-0.0108,0.0128,198
-Average,Trusted GR4J blend,August minus February,0.0424,0.0059,0.0886,197
+Average,Trusted ratio,August minus February,0.0308,0.0026,0.1084,197
+Average,Trusted GR4J blend,30 days in August against none,0.0519,0.0050,0.0969,202
+Average,Trusted GR4J blend,30 days in February against none,0.0035,-0.0102,0.0117,198
+Average,Trusted GR4J blend,August minus February,0.0436,0.0135,0.0888,197

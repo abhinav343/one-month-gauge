@@ -74,3 +74,17 @@ An independent review of the code then found three small departures from the pla
 - The fine-tuning settings and the number of epochs were chosen on donors pooled over all folds, so a target river's record before 2004 had a small say in them.
 - Catchments are excluded using their whole flow record, including the test years. Using only earlier years would change two borderline cases.
 - The review also led to more careful wording about which month is best.
+
+## Numbers updated after a full rerun
+
+28 December 2026. Everything was run again from a fresh copy of the public code, including all 28 LSTMs. The LSTMs, GR4J and the learned beliefs came out identical. LightGBM did not: its saved predictions came from an earlier version of the code that drew the training days in a different order. So every result that uses LightGBM moved a little. All results now come from the public code.
+
+| | Before | Now |
+|---|---|---|
+| LightGBM, no gauge | 0.400 | 0.405 |
+| Average of three models | 0.417 | 0.422 |
+| 30 days in August | 0.050 (0.006 to 0.097) | 0.052 (0.005 to 0.097) |
+| 30 days in February | 0.003 | 0.004 |
+| Gain where the models start below 0.3 | 0.19 | 0.25 |
+
+No conclusion changed. The same rerun found a dependency missing from the install list, and that dropout was left on while choosing the fine-tuning settings. The same settings were chosen after the fix.

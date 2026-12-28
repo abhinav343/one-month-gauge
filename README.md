@@ -6,11 +6,11 @@ I tested this on 203 catchments in peninsular India. Each was treated as if it h
 
 ## What I found
 
-**1. Measure in the monsoon, and believe it only in part.** With thirty days of measurements in August, the typical river's score rises by 0.05 (95% range 0.01 to 0.10). With thirty days in February it does not change (0.00, -0.01 to 0.01). August scored highest, but September and October were not clearly worse. Taken at face value, the measurements did not help in any month: one month in one year is a poor guide to the next ten.
+**1. Measure in the monsoon, and believe it only in part.** With thirty days of measurements in August, the typical river's score rises by 0.05 (95% range 0.005 to 0.10). With thirty days in February it does not change (0.00, -0.01 to 0.01). August scored highest, but September and October were not clearly worse. Taken at face value, the measurements did not help in any month: one month in one year is a poor guide to the next ten.
 
 ![Change in score by month](figures/months.png)
 
-**2. A few monsoon days already help.** Five days add 0.03 to 0.04, whether they are spread from June to September or taken in a row in August. A full year adds 0.07 (0.04 to 0.12).
+**2. A few monsoon days already help.** Five days add 0.03, whether they are spread from June to September or taken in a row in August. A full year adds 0.08 (0.04 to 0.12).
 
 ![Change in score by plan](figures/plans.png)
 
@@ -18,7 +18,7 @@ I tested this on 203 catchments in peninsular India. Each was treated as if it h
 
 ![Scores with and without a gauge](figures/ungauged.png)
 
-**4. Predicted floods are too small.** The highest day of the year comes out 25% too low (95% range 13% to 32%), and even a model trained on 23 years of the river's own records is 24% too low. LightGBM comes closest, at 12% (25% too low to 2% too high). On the day itself it is worse: within two days of the real peak, the prediction is 37% too low, though the timing is right about 7 times in 10. The month in August helps a little. The error in the total of the highest 2% of days falls from 31% to 27%.
+**4. Predicted floods are too small.** The highest day of the year comes out 25% too low (95% range 13% to 32%), and even a model trained on 23 years of the river's own records is 24% too low. LightGBM comes closest, at 12% too low (28% too low to 1% too high). On the day itself it is worse: within two days of the real peak, the prediction is 40% too low, though the timing is right about 7 times in 10. The month in August helps a little. The error in the total of the highest 2% of days falls from 31% to 28%.
 
 ![Size of the yearly peak](figures/floods.png)
 
@@ -29,8 +29,8 @@ The score in points 1, 2, 3 and 5 is the Kling-Gupta efficiency (KGE): 1 is perf
 ## What to be careful about
 
 - **The planned method failed.** I first wrote down a Bayesian correction, and it gave no gain: -0.01 (-0.14 to 0.09). The rule above replaced it after I had seen that. It was learned only on other rivers and earlier years, but it is not a clean test of a plan made in advance. The [design document](docs/design.md) lists every change. Points 4 and 5 came later, with a [plan committed before any of their results](docs/design-next-steps.md).
-- **The method matters.** I tried two forms of the rule from two starting points, and fine-tuning the LSTM. In August they gained between 0.03 and 0.09. Fine-tuning also gained a little in February, 0.02 (0.01 to 0.03), starting from the weaker LSTM. All are in `results/main_result.csv`.
-- **It does not help every river.** With August measurements, 62% of rivers got better and 38% got worse. Nearly all the gain is in rivers the models predict badly (0.19, against 0.01 for the rest), and it is hard to tell in advance which those are.
+- **The method matters.** I tried two forms of the rule from two starting points, and fine-tuning the LSTM. In August they gained between 0.04 and 0.09. Fine-tuning also gained a little in February, 0.02 (0.01 to 0.03), starting from the weaker LSTM. All are in `results/main_result.csv`.
+- **It does not help every river.** With August measurements, 62% of rivers got better and 38% got worse. Nearly all the gain is in rivers the models predict badly (0.25, against 0.01 for the rest), and it is hard to tell in advance which those are.
 - **There are only 15 river systems,** and they are very unequal in size. The ranges account for that, but not for the luck of training the models once more.
 - **Do not use this for flood warnings.** See point 4. The models were tuned for overall flow, and I did not tune them again for peaks.
 - **The records are imperfect.** Of 242 catchments I removed 15 where more water leaves than falls as rain, 7 whose published areas disagree, and 17 with too little test data. Many rivers are dammed, and dam releases are not in the data.
